@@ -31,7 +31,9 @@ where <code>[distro]</code> is one of
 
 <h3>Installing MATLAB</h3>
 
-<p>Each pod that requires MATLAB (including the main Drake pod) has a README in the top level directory which lists the required MATLAB version and toolboxes.  You can check your current MATLAB installation using MATLAB's <code>ver</code> command (note: we could automate this as "make check_matlab" or do it the matlab way with a Contents.m or something).  If you need to install MATLAB, MIT students should install all available toolboxes using the <a href="http://ist.mit.edu/matlab/all/student">MIT student matlab license</a>, which provides a standalone license (you don't need to be connected to any license server).  If you are not a student, then you should install the <a href="http://tig.csail.mit.edu/wiki/TIG/HowDoIInstallMatlab">CSAIL version</a> (which does require the network license).</p>
+<p>Each pod that requires MATLAB (including the main Drake pod) has a README in the top level directory which lists the required MATLAB version and toolboxes.  You can check your current MATLAB installation using MATLAB's <code>ver</code> command.  
+
+<p>Make sure that the matlab executable is in your path.  (e.g., typing <code>matlab</code> at the command line should start an instance of MATLAB).  For example, on Mac you might consider <code>sudo ln -s /Applications/MATLAB_2014a.app/bin/matlab /usr/bin</code>.
 
 <h3>Other steps (Mac OS X)</h3>
 
