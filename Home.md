@@ -1,7 +1,3 @@
-Visit the [Installation and QuickStart](Installation-and-QuickStart) page to get started. 
-
-Visit the [FAQ](FAQ) for answers to common questions.
-
 <h3>About Drake</h3>
 
 Drake ("dragon" in Middle English) is a toolbox written by the <a href="http://groups.csail.mit.edu/locomotion/">Robot Locomotion Group</a> at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). It is a collection of tools for analyzing the dynamics of our robots and building control systems for them in MATLAB.  It deals with general nonlinear systems (including hybrid systems), but also contains specialized tools for multi-link rigid-body dynamics with contact.   You might want to use Drake in your own research in order to, for example:
@@ -24,3 +20,8 @@ We hope you find this tool useful.   Please engage us <a href="https://github.co
   <li> a compiler for MATLAB (e.g., the matlab compiler, gcc, or visual studio)
 </ul>
 
+<strong>What's next?</strong>
+<ul>
+<li>Visit the [Installation and QuickStart](Installation-and-QuickStart) page to get started. 
+<li>Visit the [FAQ](FAQ) for answers to common questions.
+</ul>
