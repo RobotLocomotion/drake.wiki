@@ -1,10 +1,12 @@
+This page lists several resources that can help you get up and running with Drake, and also enable you to dig into the depths of the code.  
+
 <h3>Quickstart</h3>
 
-The quickstart contains prerequisite info, installation instructions, and tests to help you get Drake up and running.
+The [installation and quickstart](Installation-and-QuickStart) contains prerequisite info, installation instructions, and tests to help you get Drake up and running.
 
 <h3>User Manual</h3>
 
-This PDF contains a conceptual overview of Drake and includes examples to enable you to better understand Drake.
+The PDF in the source directory [doc/drake.urdf](https://github.com/RobotLocomotion/drake/blob/master/doc/drake.pdf) contains a conceptual overview of Drake and includes examples to enable you to better understand Drake.
 
 <h3>Doxygen</h3>
 
@@ -12,4 +14,4 @@ We maintain an up-to-date copy of the Doxygen documentation for Drake here. You'
 
 <h3>URDF Reference</h3>
 
-This HTML document explains how Unified Robot Description Format (URDF) files work in Drake.
+This HTML document explains how Unified Robot Description Format (URDF) files work in Drake.  This documentation is automatically generated from the XML Schema located the source directory under doc/drakeURDF.xsd .
