@@ -63,4 +63,4 @@ Note that, following the pods guidelines, make will automatically perform a loca
 <p>
 <p>
 
-If you have problems, or discover something missing from our installation instructions or lists of prerequisites, then please log a bug in <a href="http://groups.csail.mit.edu/locomotion/bugs/enter_bug.cgi?product=Drake">bugzilla</a> and choose <em>Installation and Distribution</em> from the list of components.
+If you have problems, or discover something missing from our installation instructions or lists of prerequisites, then please file and issue and tag it as <em>installation</em>.
