@@ -1,0 +1,29 @@
+<hr>
+
+<strong>Q1.</strong>When I'm using VMWare (Fusion, Workstation) I cannot get the 3D visualizer to work. How do I fix that?
+
+<strong>A1.</strong>Symptom: the simulation runs and the visualization window appears, but no objects are actually drawn. This appeared to be due to display drivers and/or non support of hardware-accelerated rendering.To address this, go to <i>Virtual Machine Settings</i>, and check the <i>Accelerate 3D Graphics</i> box under Display settings; now the simulations draw properly.
+<hr>
+
+<strong>Q2.</strong> I can't get my compiled Java classes to work in Drake (e.g. after running make)
+
+<strong>A2.</strong> This could possibly be an issue with the version of the Java compiler (javac) installed on your system. MATLAB currently cannot run classes that have been compiled with the Java 1.7 (or free alternative compilers that are version 1.7 compliant). You should retarget your compiling for version 1.6. This can be done by passing javac the --source=1.6 --target=1.6 flags.
+<hr>
+
+<strong>Q3.</strong> Error building Drake w/ MATLAB R2013a after switching to Mavericks
+
+Symptoms: when running make in drake, you get the following error messages:
+xcodebuild: error: SDK "macosx10.7" cannot be located.
+xcrun: error: unable to find utility "clang", not a developer tool or in PATH
+-- compiler1 version string:
+-- compiler2 version string: 4.2.1
+CMake Error at cmake/mex.cmake:203 (message):
+  Your cmake C compiler is: /usr/bin/cc but your mex options use: xcrun -sdk
+  macosx10.7 clang .  Consider rerunning 'mex -setup' in Matlab.
+
+<strong>A3.</strong> 
+Cause: Matlab's mexopts.sh in the bin folder of your Matlab installation statically refers to the 10.7 sdk, which was removed in Mavericks . 
+
+<a href="http://stackoverflow.com/questions/20294160/matlab-error-regarding-compile-mex-command"> Fix: Replace all occurrences of '10.7' in mexopts.sh by '10.9'. After this, run 'mex -setup' in Matlab and select the option that mentions mexopts.sh (option 1 in my case).</a>
+
+<hr>
