@@ -20,7 +20,7 @@ We hope you find this tool useful.   Please engage us <a href="https://github.co
   <li> a compiler for MATLAB (e.g., the matlab compiler, gcc, or visual studio)
 </ul>
 
-<strong>What's next?</strong>
+<strong>Next steps:</strong>
 <ul>
 <li>Visit the [Installation and QuickStart](Installation-and-QuickStart) page to get started. 
 <li>Visit the [FAQ](FAQ) for answers to common questions.
