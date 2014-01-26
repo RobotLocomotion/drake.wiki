@@ -1,4 +1,4 @@
-This page lists several resources that can help you get up and running with Drake, and also enable you to dig into the depths of the code.  
+This page lists several resources that can help you get up and running with Drake, and also enable you to dig into the depths of the code.  The current documentation needs a lot of work (contributions welcome), but we do have a pretty rich set of examples in the source directory to help you get started.
 
 <h3>Quickstart</h3>
 
