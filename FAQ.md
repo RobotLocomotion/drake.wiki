@@ -1,4 +1,4 @@
-<h2>Frequently Asked Questions</h2>
+<h3>Frequently Asked Questions</h3>
 
 <hr>
 
