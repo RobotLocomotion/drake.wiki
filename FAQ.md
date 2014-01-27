@@ -1,3 +1,5 @@
+<h2>Frequently Asked Questions</h2>
+
 <hr>
 
 <strong>Q1.</strong>When I'm using VMWare (Fusion, Workstation) I cannot get the 3D visualizer to work. How do I fix that?
