@@ -10,8 +10,8 @@ The PDF in the source directory [doc/drake.urdf](https://github.com/RobotLocomot
 
 <h3>Doxygen</h3>
 
-We maintain an up-to-date copy of the Doxygen documentation for Drake here. You'll find the code structure and annotation here, and if you're looking for a specific method, attribute, etc., this is the place to look.
+We maintain an up-to-date copy of the Doxygen documentation for Drake [here](http://drake.mit.edu/docs/). You'll find the code structure and annotation here, and if you're looking for a specific method, attribute, etc., this is the place to look.
 
 <h3>URDF Reference</h3>
 
-This HTML document explains how Unified Robot Description Format (URDF) files work in Drake.  This documentation is automatically generated from the XML Schema located the source directory under doc/drakeURDF.xsd .
+[This HTML document](http://drake.mit.edu/docs/drakedocs/urdf/drakeURDF.html) explains how Unified Robot Description Format (URDF) files work in Drake.  This documentation is automatically generated from the XML Schema located the source directory under doc/drakeURDF.xsd .
