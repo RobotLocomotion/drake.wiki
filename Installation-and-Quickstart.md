@@ -56,9 +56,19 @@ Note that, following the pods guidelines, make will automatically perform a loca
 
 <h3>Test your installation</h3>
 
+<p>In the drake directory (not the distro directory, but the drake subdirectory), start a matlab session and run <code>addpath_drake</code>.  Then <code>cd</code> into the examples directories and try some things out.  Here are a few fun ones to get you started:
+<ul>
+  <li> <code>runLQR</code> in the <code>examples/CartPole</code> directory</li>
+  <li> <code>runLQR</code> in the <code>examples/Quadrotor2D</code> directory</li>
+  <li> <code>RimlessWheelPlant.run()</code> in the <code>examples/RimlessWheel</code> directory</li>
+  <li> <code>StateMachineControl.run()</code> in the <code>examples/PlanarMonopodHopper</code> directory</li>
+</ul>
+
+For an exhaustive test (which can take more than an hour to run if you have all of the backend solvers enabled), consider running the following from the system terminal (not the matlab terminal) command line:
 <ul>
 <code>make test</code>
 </ul>
+Currently, the make test script is setup to send a summary of the success / failures to our continuous integration server after it finishes all of the jobs.  This was our internal setup, and has been left there for now so that we can help you debug your installations.
 
 <p>
 <p>
