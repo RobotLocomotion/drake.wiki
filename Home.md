@@ -1,4 +1,4 @@
-<p align=center> ![](http://drake.mit.edu/sites/all/themes/robotlib/logo.png) </p>
+<p align=center> <img src="http://drake.mit.edu/sites/all/themes/robotlib/logo.png"> </p>
 
 <h3> <b>Drake</b>: A planning, control, and analysis toolbox for nonlinear dynamical systems </h3>
 
