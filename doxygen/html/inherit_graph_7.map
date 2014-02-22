@@ -1,7 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$class_lyapunov_function.html" title="interface class for Lyapunov functions " alt="" coords="6,33,144,63"/>
-<area shape="rect" id="node2" href="$class_function_handle_lyapunov_function.html" title="FunctionHandleLyapunovFunction" alt="" coords="192,5,432,35"/>
-<area shape="rect" id="node3" href="$class_polynomial_lyapunov_function.html" title="PolynomialLyapunovFunction" alt="" coords="208,59,416,90"/>
-<area shape="rect" id="node4" href="$class_quadratic_lyapunov_function.html" title="x&#39;*S*x + x&#39;*s1 + s2 S,s1,s2 can be doubles or trajectories (yielding a time&#45;varying quadratic) ..." alt="" coords="498,31,699,62"/>
-<area shape="rect" id="node5" href="$class_spot_polynomial_lyapunov_function.html" title="SpotPolynomialLyapunovFunction" alt="" coords="480,86,717,117"/>
-</map>

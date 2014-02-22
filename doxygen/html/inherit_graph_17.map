@@ -1,5 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$class_time_stepping_rigid_body_sensor.html" title="analogous to RigidBodySensor, but for TimeStepping manipulators " alt="" coords="5,14,222,45"/>
-<area shape="rect" id="node2" href="$class_time_stepping_rigid_body_sensor_with_state.html" title="Sensors that have internal dynamics we want to model, or sensors that need to be prevented from being..." alt="" coords="269,4,486,54"/>
-<area shape="rect" id="node3" href="$class_contact_force_torque_sensor.html" title="ContactForceTorqueSensor" alt="" coords="534,14,727,45"/>
-</map>

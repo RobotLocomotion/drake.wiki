@@ -1,5 +1,0 @@
-<map id="PolynomialLyapunovFunction" name="PolynomialLyapunovFunction">
-<area shape="rect" id="node3" href="$class_quadratic_lyapunov_function.html" title="x&#39;*S*x + x&#39;*s1 + s2 S,s1,s2 can be doubles or trajectories (yielding a time&#45;varying quadratic) ..." alt="" coords="5,166,205,197"/>
-<area shape="rect" id="node4" href="$class_spot_polynomial_lyapunov_function.html" title="SpotPolynomialLyapunovFunction" alt="" coords="229,166,465,197"/>
-<area shape="rect" id="node2" href="$class_lyapunov_function.html" title="interface class for Lyapunov functions " alt="" coords="158,6,295,37"/>
-</map>

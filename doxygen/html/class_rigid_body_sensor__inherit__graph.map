@@ -1,6 +1,0 @@
-<map id="RigidBodySensor" name="RigidBodySensor">
-<area shape="rect" id="node3" href="$class_full_state_feedback_sensor.html" title="FullStateFeedbackSensor" alt="" coords="5,166,184,197"/>
-<area shape="rect" id="node4" href="$class_rigid_body_inertial_measurement_unit.html" title="outputs angular orientation, angular velocity, and linear acceleration " alt="" coords="209,166,452,197"/>
-<area shape="rect" id="node5" href="$class_rigid_body_joint_sensor.html" title="outputs a (vector of) joint positions, given a mask specifying which DOF to include ..." alt="" coords="476,166,633,197"/>
-<area shape="rect" id="node2" href="$class_rigid_body_element.html" title="handles lazy binding of urdf parameters to rigid body element values " alt="" coords="262,6,399,37"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="HybridStateTransform" name="HybridStateTransform">
-<area shape="rect" id="node2" href="$class_coordinate_transform.html" title="CoordinateTransform" alt="" coords="6,166,164,197"/>
-<area shape="rect" id="node3" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="33,86,137,117"/>
-<area shape="rect" id="node4" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="19,6,151,37"/>
-</map>

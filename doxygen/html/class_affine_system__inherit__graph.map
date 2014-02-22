@@ -1,9 +1,0 @@
-<map id="AffineSystem" name="AffineSystem">
-<area shape="rect" id="node5" href="$class_affine_transform.html" title="represents a coordinate transform of the form x_to = T*x_from + b " alt="" coords="4,326,128,357"/>
-<area shape="rect" id="node6" href="$class_const_or_passthrough_system.html" title="Passes through a signal from input to output, optionally replacing some outputs with constant values..." alt="" coords="153,326,351,357"/>
-<area shape="rect" id="node8" href="$class_linear_system.html" title="LinearSystem" alt="" coords="375,326,480,357"/>
-<area shape="rect" id="node2" href="$class_polynomial_system.html" title="A dynamical system described by rational polynomial dynamics, and polynomial outputs. " alt="" coords="184,166,320,197"/>
-<area shape="rect" id="node3" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="200,86,304,117"/>
-<area shape="rect" id="node4" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="185,6,317,37"/>
-<area shape="rect" id="node7" href="$class_scope_system.html" title="A simple system that will pass the input through to the output, but publish it to the lcmscope on the..." alt="" coords="200,406,304,437"/>
-</map>

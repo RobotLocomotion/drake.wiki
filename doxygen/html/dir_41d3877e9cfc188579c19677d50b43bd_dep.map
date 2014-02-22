@@ -1,7 +1,0 @@
-<map id="util/obstacles" name="util/obstacles">
-<area shape="rect" id="node2" href="dir_ad7460e84f7940f529b041208ca74efe.html" title="@Obstacle" alt="" coords="374,67,463,115"/>
-<area shape="rect" id="node3" href="dir_65d8f7c75c50b955e12c548ed834deeb.html" title="@ObstacleField" alt="" coords="231,67,349,115"/>
-<area shape="rect" id="node4" href="dir_8b06a04b2a56ff0a21d100c273afba8e.html" title="@PolygonalObstacle2D" alt="" coords="38,67,207,115"/>
-<area shape="rect" id="clust2" href="dir_41d3877e9cfc188579c19677d50b43bd.html" alt="" coords="27,56,579,125"/>
-<area shape="rect" id="clust1" href="dir_23ec12649285f9fabf3a6b7380226c28.html" title="util" alt="" coords="16,16,589,136"/>
-</map>

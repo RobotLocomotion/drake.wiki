@@ -1,5 +1,0 @@
-<map id="VisualizerWithObstacles" name="VisualizerWithObstacles">
-<area shape="rect" id="node2" href="$class_visualizer.html" title="An interface class which draws (e.g., produces a plot) the output of another dynamical system..." alt="" coords="50,166,133,197"/>
-<area shape="rect" id="node3" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="40,86,144,117"/>
-<area shape="rect" id="node4" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="25,6,157,37"/>
-</map>

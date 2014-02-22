@@ -1,6 +1,0 @@
-<map id="RigidBodyForceElement" name="RigidBodyForceElement">
-<area shape="rect" id="node3" href="$class_rigid_body_spring_damper.html" title="RigidBodySpringDamper" alt="" coords="4,166,181,197"/>
-<area shape="rect" id="node4" href="$class_rigid_body_thrust.html" title="RigidBodyThrust" alt="" coords="206,166,332,197"/>
-<area shape="rect" id="node5" href="$class_rigid_body_wing.html" title="RigidBodyWing" alt="" coords="356,166,472,197"/>
-<area shape="rect" id="node2" href="$class_rigid_body_element.html" title="handles lazy binding of urdf parameters to rigid body element values " alt="" coords="201,6,337,37"/>
-</map>

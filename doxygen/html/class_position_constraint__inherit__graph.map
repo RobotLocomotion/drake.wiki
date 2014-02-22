@@ -1,8 +1,0 @@
-<map id="PositionConstraint" name="PositionConstraint">
-<area shape="rect" id="node4" href="$class_relative_position_constraint.html" title="Constraining points in bodyA to be within a bounding box in B&#39; frame on bodyB. " alt="" coords="4,246,192,277"/>
-<area shape="rect" id="node5" href="$class_world_co_m_constraint.html" title="WorldCoMConstraint" alt="" coords="218,246,371,277"/>
-<area shape="rect" id="node6" href="$class_world_position_constraint.html" title="WorldPositionConstraint" alt="" coords="396,246,572,277"/>
-<area shape="rect" id="node2" href="$class_single_time_kinematic_constraint.html" title="An abstract class. " alt="" coords="184,86,405,117"/>
-<area shape="rect" id="node3" href="$class_rigid_body_constraint.html" title="RigidBodyConstraint" alt="" coords="219,6,371,37"/>
-<area shape="rect" id="node7" href="$class_world_position_in_frame_constraint.html" title="WorldPositionInFrameConstraint" alt="" coords="370,326,597,357"/>
-</map>

@@ -1,6 +1,0 @@
-<map id="WorldPositionInFrameConstraint" name="WorldPositionInFrameConstraint">
-<area shape="rect" id="node2" href="$class_world_position_constraint.html" title="WorldPositionConstraint" alt="" coords="31,246,207,277"/>
-<area shape="rect" id="node3" href="$class_position_constraint.html" title="PositionConstraint" alt="" coords="49,166,188,197"/>
-<area shape="rect" id="node4" href="$class_single_time_kinematic_constraint.html" title="An abstract class. " alt="" coords="8,86,229,117"/>
-<area shape="rect" id="node5" href="$class_rigid_body_constraint.html" title="RigidBodyConstraint" alt="" coords="43,6,195,37"/>
-</map>

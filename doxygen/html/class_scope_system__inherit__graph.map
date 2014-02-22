@@ -1,7 +1,0 @@
-<map id="ScopeSystem" name="ScopeSystem">
-<area shape="rect" id="node2" href="$class_const_or_passthrough_system.html" title="Passes through a signal from input to output, optionally replacing some outputs with constant values..." alt="" coords="5,326,203,357"/>
-<area shape="rect" id="node3" href="$class_affine_system.html" title="Implements xcdot = Ac*x + Bc*u + xcdot0 xdn = Ad*x + Bd*u + xdn0 y = C*x + D*u + y0. " alt="" coords="52,246,156,277"/>
-<area shape="rect" id="node4" href="$class_polynomial_system.html" title="A dynamical system described by rational polynomial dynamics, and polynomial outputs. " alt="" coords="36,166,172,197"/>
-<area shape="rect" id="node5" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="52,86,156,117"/>
-<area shape="rect" id="node6" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="37,6,169,37"/>
-</map>
