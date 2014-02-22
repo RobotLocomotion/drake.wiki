@@ -1,0 +1,7 @@
+<map id="CoordinateFrame" name="CoordinateFrame">
+<area shape="rect" id="node3" href="$class_l_c_m_coordinate_frame.html" title="LCMCoordinateFrame" alt="" coords="327,5,487,35"/>
+<area shape="rect" id="node4" href="$class_l_c_m_coordinate_frame_w_coder.html" title="LCMCoordinateFrameWCoder" alt="" coords="302,59,512,90"/>
+<area shape="rect" id="node5" href="$class_multi_coordinate_frame.html" title="Makes a mux&#39;d coordinate frame out of a list of other frames. " alt="" coords="324,114,489,145"/>
+<area shape="rect" id="node6" href="$class_singleton_coordinate_frame.html" title="SingletonCoordinateFrame" alt="" coords="310,169,503,199"/>
+<area shape="rect" id="node2" href="$classhandle.html" title="handle" alt="" coords="6,87,71,118"/>
+</map>

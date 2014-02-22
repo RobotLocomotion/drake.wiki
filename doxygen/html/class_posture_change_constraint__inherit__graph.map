@@ -1,0 +1,4 @@
+<map id="PostureChangeConstraint" name="PostureChangeConstraint">
+<area shape="rect" id="node2" href="$class_multiple_time_linear_posture_constraint.html" title="A linear constraint on the robot posture for multiple times. " alt="" coords="4,86,195,136"/>
+<area shape="rect" id="node3" href="$class_rigid_body_constraint.html" title="RigidBodyConstraint" alt="" coords="24,6,176,37"/>
+</map>

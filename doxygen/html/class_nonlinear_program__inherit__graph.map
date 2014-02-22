@@ -1,0 +1,4 @@
+<map id="NonlinearProgram" name="NonlinearProgram">
+<area shape="rect" id="node2" href="$class_polynomial_program.html" title="Provides a common interface for polynomial optimization. " alt="" coords="4,86,149,117"/>
+<area shape="rect" id="node3" href="$class_quadratic_program.html" title="Provides a common interface to the wealth of QP solvers that we have kicking around. " alt="" coords="175,86,313,117"/>
+</map>

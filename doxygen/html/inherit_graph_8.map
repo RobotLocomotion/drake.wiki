@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$class_nonlinear_program.html" title="minimize_x objective(x) subject to nonlinear_equality_constraints(x) = 0 nonlinear_inequality_constra..." alt="" coords="5,33,144,63"/>
+<area shape="rect" id="node2" href="$class_polynomial_program.html" title="Provides a common interface for polynomial optimization. " alt="" coords="192,5,338,35"/>
+<area shape="rect" id="node3" href="$class_quadratic_program.html" title="Provides a common interface to the wealth of QP solvers that we have kicking around. " alt="" coords="196,59,335,90"/>
+</map>

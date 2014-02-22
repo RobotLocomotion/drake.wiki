@@ -1,0 +1,4 @@
+<map id="RigidBodyHeightMapTerrain" name="RigidBodyHeightMapTerrain">
+<area shape="rect" id="node2" href="$class_rigid_body_terrain.html" title="basic interface class for terrain (note that this class provides a default implementation with z=0 ev..." alt="" coords="40,86,169,117"/>
+<area shape="rect" id="node3" href="$class_rigid_body_element.html" title="handles lazy binding of urdf parameters to rigid body element values " alt="" coords="37,6,173,37"/>
+</map>

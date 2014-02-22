@@ -1,0 +1,7 @@
+<map id="LCMCoordinateFrame" name="LCMCoordinateFrame">
+<area shape="rect" id="node2" href="$class_coordinate_frame.html" title="Every input, state, and output in a DynamicalSystem has a coordinate frame attached to it..." alt="" coords="4,86,136,117"/>
+<area shape="rect" id="node3" href="$classhandle.html" title="handle" alt="" coords="254,6,319,37"/>
+<area shape="rect" id="node4" href="$class_l_c_m_subscriber.html" title="defines an interface for LCM objects that get wrapped up in matlab vectors " alt="" coords="160,86,276,117"/>
+<area shape="rect" id="node5" href="$class_l_c_m_publisher.html" title="defines an interface for an object that can publish a double on an LCM channel. " alt="" coords="301,86,408,117"/>
+<area shape="rect" id="node6" href="$class_singleton.html" title="Implements a singleton design pattern. " alt="" coords="432,86,513,117"/>
+</map>

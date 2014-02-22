@@ -1,0 +1,6 @@
+<map id="QuatConstraint" name="QuatConstraint">
+<area shape="rect" id="node4" href="$class_relative_quat_constraint.html" title="Constrains the orientation of the body reference frame of link A relative to Frame B&#39; fixed to Body B..." alt="" coords="5,246,173,277"/>
+<area shape="rect" id="node5" href="$class_world_quat_constraint.html" title="Constrain the body satisfies (quat&#39;*quat_des)^2 in [1&#45;tol, tol];. " alt="" coords="198,246,353,277"/>
+<area shape="rect" id="node2" href="$class_single_time_kinematic_constraint.html" title="An abstract class. " alt="" coords="72,86,293,117"/>
+<area shape="rect" id="node3" href="$class_rigid_body_constraint.html" title="RigidBodyConstraint" alt="" coords="107,6,259,37"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="PolynomialSystem" name="PolynomialSystem">
+<area shape="rect" id="node4" href="$class_affine_system.html" title="Implements xcdot = Ac*x + Bc*u + xcdot0 xdn = Ad*x + Bd*u + xdn0 y = C*x + D*u + y0. " alt="" coords="200,246,304,277"/>
+<area shape="rect" id="node9" href="$class_polynomial_trajectory_system.html" title="dynamics, update, output are polynomial in x and u, but not necessarily polynomial in t..." alt="" coords="328,246,528,277"/>
+<area shape="rect" id="node10" href="$class_spot_polynomial_system.html" title="SpotPolynomialSystem" alt="" coords="552,246,717,277"/>
+<area shape="rect" id="node2" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="376,86,480,117"/>
+<area shape="rect" id="node3" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="361,6,493,37"/>
+<area shape="rect" id="node5" href="$class_affine_transform.html" title="represents a coordinate transform of the form x_to = T*x_from + b " alt="" coords="4,326,128,357"/>
+<area shape="rect" id="node6" href="$class_const_or_passthrough_system.html" title="Passes through a signal from input to output, optionally replacing some outputs with constant values..." alt="" coords="153,326,351,357"/>
+<area shape="rect" id="node8" href="$class_linear_system.html" title="LinearSystem" alt="" coords="375,326,480,357"/>
+<area shape="rect" id="node7" href="$class_scope_system.html" title="A simple system that will pass the input through to the output, but publish it to the lcmscope on the..." alt="" coords="200,406,304,437"/>
+</map>

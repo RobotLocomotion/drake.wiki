@@ -1,0 +1,27 @@
+<map id="SingleTimeKinematicConstraint" name="SingleTimeKinematicConstraint">
+<area shape="rect" id="node3" href="$class_all_bodies_closest_distance_constraint.html" title="Constraining the closest distance between all bodies to be within [lb,ub]. " alt="" coords="492,12,673,62"/>
+<area shape="rect" id="node4" href="$class_euler_constraint.html" title="constraint the roll, pitch, yaw angles (in intrinsic z&#45;y&#39;&#45;x&#39;&#39; order) to be within the bounding box [l..." alt="" coords="523,86,643,117"/>
+<area shape="rect" id="node6" href="$class_gaze_constraint.html" title="GazeConstraint" alt="" coords="523,141,643,171"/>
+<area shape="rect" id="node16" href="$class_point2_line_seg_dist_constraint.html" title="This constrain the distance between a point on a body to a line segment is within a range..." alt="" coords="481,195,684,226"/>
+<area shape="rect" id="node17" href="$class_point2_point_distance_constraint.html" title="constrain the distance between ptA(:,i) on bodyA to ptB(:,i) on bodyB to be within the range of [lb(i..." alt="" coords="474,250,691,281"/>
+<area shape="rect" id="node18" href="$class_position_constraint.html" title="PositionConstraint" alt="" coords="513,305,652,335"/>
+<area shape="rect" id="node23" href="$class_quat_constraint.html" title="Constrain the quaternion to satisfy the following conditions: 2*(quat&#39;*quat_des)^2&#45;1 in [cos(tol) 1]..." alt="" coords="523,386,642,417"/>
+<area shape="rect" id="node26" href="$class_task_space_constraint.html" title="TaskSpaceConstraint" alt="" coords="506,441,660,471"/>
+<area shape="rect" id="node2" href="$class_rigid_body_constraint.html" title="RigidBodyConstraint" alt="" coords="5,223,157,254"/>
+<area shape="rect" id="node5" href="$class_world_euler_constraint.html" title="constraint the roll, pitch, yaw angles (in intrinsic z&#45;y&#39;&#45;x&#39;&#39; order) to be within the bounding box [l..." alt="" coords="755,18,912,49"/>
+<area shape="rect" id="node7" href="$class_gaze_dir_constraint.html" title="GazeDirConstraint" alt="" coords="764,73,903,103"/>
+<area shape="rect" id="node10" href="$class_gaze_orient_constraint.html" title="GazeOrientConstraint" alt="" coords="753,141,914,171"/>
+<area shape="rect" id="node13" href="$class_gaze_target_constraint.html" title="GazeTargetConstraint" alt="" coords="753,195,914,226"/>
+<area shape="rect" id="node8" href="$class_relative_gaze_dir_constraint.html" title="RelativeGazeDirConstraint" alt="" coords="996,5,1185,35"/>
+<area shape="rect" id="node9" href="$class_world_gaze_dir_constraint.html" title="WorldGazeDirConstraint" alt="" coords="1002,59,1179,90"/>
+<area shape="rect" id="node11" href="$class_relative_gaze_orient_constraint.html" title="RelativeGazeOrientConstraint" alt="" coords="985,114,1196,145"/>
+<area shape="rect" id="node12" href="$class_world_gaze_orient_constraint.html" title="WorldGazeOrientConstraint" alt="" coords="992,169,1190,199"/>
+<area shape="rect" id="node14" href="$class_relative_gaze_target_constraint.html" title="This constrains that a camera on body_a can gaze at a point on body_b. " alt="" coords="985,223,1196,254"/>
+<area shape="rect" id="node15" href="$class_world_gaze_target_constraint.html" title="WorldGazeTargetConstraint" alt="" coords="992,278,1190,309"/>
+<area shape="rect" id="node19" href="$class_relative_position_constraint.html" title="Constraining points in bodyA to be within a bounding box in B&#39; frame on bodyB. " alt="" coords="739,250,928,281"/>
+<area shape="rect" id="node20" href="$class_world_co_m_constraint.html" title="WorldCoMConstraint" alt="" coords="756,305,910,335"/>
+<area shape="rect" id="node21" href="$class_world_position_constraint.html" title="WorldPositionConstraint" alt="" coords="745,359,921,390"/>
+<area shape="rect" id="node22" href="$class_world_position_in_frame_constraint.html" title="WorldPositionInFrameConstraint" alt="" coords="977,359,1205,390"/>
+<area shape="rect" id="node24" href="$class_relative_quat_constraint.html" title="Constrains the orientation of the body reference frame of link A relative to Frame B&#39; fixed to Body B..." alt="" coords="749,414,918,445"/>
+<area shape="rect" id="node25" href="$class_world_quat_constraint.html" title="Constrain the body satisfies (quat&#39;*quat_des)^2 in [1&#45;tol, tol];. " alt="" coords="755,469,911,499"/>
+</map>

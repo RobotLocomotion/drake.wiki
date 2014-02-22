@@ -1,0 +1,5 @@
+<map id="SingletonCoordinateFrame" name="SingletonCoordinateFrame">
+<area shape="rect" id="node2" href="$class_coordinate_frame.html" title="Every input, state, and output in a DynamicalSystem has a coordinate frame attached to it..." alt="" coords="4,86,136,117"/>
+<area shape="rect" id="node3" href="$classhandle.html" title="handle" alt="" coords="104,6,168,37"/>
+<area shape="rect" id="node4" href="$class_singleton.html" title="Implements a singleton design pattern. " alt="" coords="160,86,241,117"/>
+</map>

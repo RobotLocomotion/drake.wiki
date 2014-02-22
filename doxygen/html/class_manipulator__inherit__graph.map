@@ -1,0 +1,7 @@
+<map id="Manipulator" name="Manipulator">
+<area shape="rect" id="node5" href="$class_rigid_body_manipulator.html" title="This class wraps the spatial vector library (v1) provided by Roy Featherstone on his website: http://..." alt="" coords="24,326,187,357"/>
+<area shape="rect" id="node2" href="$class_second_order_system.html" title="An abstract class that wraps qddot = f(t,q,qdot,u). " alt="" coords="30,166,180,197"/>
+<area shape="rect" id="node3" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="53,86,157,117"/>
+<area shape="rect" id="node4" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="39,6,171,37"/>
+<area shape="rect" id="node6" href="$class_planar_rigid_body_manipulator.html" title="This class wraps the planar pieces of the spatial vector library (v1) provided by Roy Featherstone on..." alt="" coords="4,406,205,437"/>
+</map>

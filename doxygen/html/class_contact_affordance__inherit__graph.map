@@ -1,0 +1,6 @@
+<map id="ContactAffordance" name="ContactAffordance">
+<area shape="rect" id="node2" href="$class_contact_shape_affordance.html" title="ContactShapeAffordance" alt="" coords="210,5,390,35"/>
+<area shape="rect" id="node3" href="$class_cylindrical_contact_affordance.html" title="CylindricalContactAffordance" alt="" coords="195,59,405,90"/>
+<area shape="rect" id="node4" href="$class_planar_contact_affordance.html" title="PlanarContactAffordance" alt="" coords="209,114,391,145"/>
+<area shape="rect" id="node5" href="$class_polygonal_contact_affordance.html" title="PolygonalContactAffordance" alt="" coords="198,169,402,199"/>
+</map>

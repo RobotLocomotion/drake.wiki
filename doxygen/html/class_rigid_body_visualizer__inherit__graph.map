@@ -1,0 +1,7 @@
+<map id="RigidBodyVisualizer" name="RigidBodyVisualizer">
+<area shape="rect" id="node5" href="$class_bot_visualizer.html" title="Wraps the visualizer functionality around the drake libbot visualizer (externally compiled program)..." alt="" coords="5,326,109,357"/>
+<area shape="rect" id="node6" href="$class_rigid_body_w_r_l_visualizer.html" title="Loads a URDF file and implements the draw function. " alt="" coords="134,326,308,357"/>
+<area shape="rect" id="node2" href="$class_visualizer.html" title="An interface class which draws (e.g., produces a plot) the output of another dynamical system..." alt="" coords="97,166,180,197"/>
+<area shape="rect" id="node3" href="$class_drake_system.html" title="A DynamicalSystem with the functionality (dynamics, update, outputs, etc) implemented in matlab..." alt="" coords="87,86,191,117"/>
+<area shape="rect" id="node4" href="$class_dynamical_system.html" title="An interface class for a state&#45;space dynamical system with a single (vector) input u..." alt="" coords="72,6,204,37"/>
+</map>
