@@ -22,7 +22,7 @@ where <code>[distro]</code> is one of
 <p>We have automated the acquisition of prerequisites from the most common package managers: Homebrew and MacPorts (for Mac) and Apt-get (for Ubuntu).  To install them automatically, <code>cd</code> into your pod or pods collection and run <em>one of</em> the following:
 
 <ul>
-<li><em>Homebrew</em>: <code>brew update; make install_prereqs_homebrew</code>
+<li><em>Homebrew</em>: <code>brew update; make install_prereqs_homebrew</code> then add <code>export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig</code> to your <code>.bashrc</code>
 <li><em>MacPorts</em>: <code>sudo port selfupdate; sudo make install_prereqs_macports</code>
 <li><em>Ubuntu</em>: <code>sudo apt-get update; sudo make install_prereqs_ubuntu</code>
 </ul>
@@ -34,13 +34,6 @@ where <code>[distro]</code> is one of
 <p>Each pod that requires MATLAB (including the main Drake pod) has a README in the top level directory which lists the required MATLAB version and toolboxes.  You can check your current MATLAB installation using MATLAB's <code>ver</code> command.  
 
 <p>Make sure that the matlab executable is in your path.  (e.g., typing <code>matlab</code> at the command line should start an instance of MATLAB).  For example, on Mac you might consider <code>sudo ln -s /Applications/MATLAB_2014a.app/bin/matlab /usr/bin</code>.
-
-<h3>Other steps (Mac OS X)</h3>
-
-<p> Add the following lines to your <code>.bashrc</code> file:
-<ul>
-export PKG_CONFIG_PATH=/usr/X11/lib/pkgconfig    
-</ul>
 
 <h3>Build the collection</h3>
 
