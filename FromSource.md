@@ -20,7 +20,7 @@ where <code>[distro]</code> is one of
 ### Platform specific instructions
 
 * [Windows (using cygwin)](Cygwin)
-* [Mac (using homebrew -- recommended)](Homebrew)
+* [Mac (using homebrew -- recommended for mac)](Homebrew)
 * [Mac (using macports)](MacPorts)
 * [Ubuntu (using apt-get)](Ubuntu)
 
