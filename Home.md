@@ -17,7 +17,6 @@ We hope you find this tool useful.   Please engage us <a href="https://github.co
 <ul>
   <li> MATLAB version 7.6 or above 
   <li> Simulink 
-  <li> a compiler for MATLAB (e.g., the matlab compiler, gcc, or visual studio)
 </ul>
 
 <strong>Next steps:</strong>
