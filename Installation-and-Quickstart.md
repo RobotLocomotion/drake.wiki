@@ -1,21 +1,26 @@
+<h3>Installing MATLAB</h3>
+
+<p>Drake is a MATLAB-based toolbox.  It requires:
+<ul>
+<li>MATLAB R2008a (v7.6) or later, R2012a or later recommended
+<li>Simulink
+</ul>
+A number of other toolboxes are used by Drake packages.  You can check your current MATLAB installation using MATLAB's <code>ver</code> command.  You can check the list of packages used by Drake in the <a href="https://github.com/RobotLocomotion/drake/blob/master/README">README</a>. 
+
+<h3>Choose an installation method</h3>
+
+You can choose to install a pre-compiled version of Drake, or to build it from source.  The pre-compiled version is much easier to install, but the source version is easier to update and will make it easier for you to contribute your fixes/improvements.  The source installation instructions are platform dependent, and rely on you having a package manager to help install the prerequisites.
+
+<ul>
+<li> [Binary installation (in alpha; currently only for Windows 64-bit)](FromBinary)
+<li> [Source installation (mac, linux, windows)](FromSource)
+</ul>
+
+
+
 <h3>Before you begin</h3>
 
 Drake is currently only supported on Mac and Linux; restoring Windows support will simply require cleaning up the make scripts.  For Mac, the instructions assume that you have X11/XQuartz installed, and everything will be easier if you are already using either Homebrew or MacPorts (if you're trying to decide, we recommend Homebrew).
-
-<h3>Getting Drake</h3>
-
-Drake is compliant with the <a href="http://sourceforge.net/p/pods/home/Home/">PODs</a> software development guidelines.  For convenience, we have created pods or wrapper pods for most of the prerequisites, externals, and solvers that you might want to use with Drake.  Some of these will require you to have access to the software licenses.  
-
-<ul>
-<code>git clone https://github.com/RobotLocomotion/drake-distro.git --recursive -b [distro]</code>
-</ul>
-where <code>[distro]</code> is one of 
-<ul>
-  <li><code>minimal</code> - include drake and spotless (all open-source)
-  <li><code>lcm</code> - drake, spotless, and lcm (all open-source)
-  <li><code>rigidbody</code> - drake, spotless, lcm, libbot, bullet, avl, and xfoil (all open-source)
-  <li><code>master</code> - all of the pods used in drake.  (intended for members of the Robot Locomotion Group only - requires access to our shared licenses).
-</ul>
 
 <h3>Installing prerequisites from a package manager</h3>
 
