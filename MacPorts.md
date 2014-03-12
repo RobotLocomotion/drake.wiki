@@ -8,8 +8,8 @@ Then run the following
 
 ```
 cd drake-distro
-brew update
-make install_prereqs_macports
+sudo port selfupdate
+sudo make install_prereqs_macports
 ```
 
 You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
