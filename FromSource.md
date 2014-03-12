@@ -39,17 +39,22 @@ Add <code>drake-distro/build/config/setup_all.sh</code> to your <code>.bashrc</c
 
 ### Test your installation
 
-In the drake directory (not the distro directory, but the drake subdirectory), start a matlab session and run <code>addpath_drake</code>.  Then <code>cd</code> into the examples directories and try some things out.  Here are a few fun ones to get you started:
+Start MATLAB, then at the MATLAB prompt do
+```
+cd drake-distro/drake
+addpath_drake
+```
+Then <code>cd</code> into the examples directories and try some things out.  Here are a few fun ones to get you started:
 * <code>runLQR</code> in the <code>examples/CartPole</code> directory
 * <code>runLQR</code> in the <code>examples/Quadrotor2D</code> directory
 * <code>RimlessWheelPlant.run()</code> in the <code>examples/RimlessWheel</code> directory
 * <code>StateMachineControl.run()</code> in the <code>examples/PlanarMonopodHopper</code> directory
 
-For an exhaustive test (which can take more than an hour to run if you have all of the backend solvers enabled), consider running the following from the system terminal (not the matlab terminal) command line:
+For an exhaustive test (which can take more than an hour to run if you have all of the backend solvers enabled), consider running the following from the system terminal (not the MATLAB terminal) command line:
 ```
 make test
 ```
-Note that this is slow -- it starts a fresh instance of matlab for every individual test -- but it is the most robust way to test for issues that can potentially crash matlab.  Currently, the make test script is setup to send a summary of the success / failures to our continuous integration server after it finishes all of the jobs.  This was our internal setup, and has been left there for now so that we can help you debug your installations.
+Note that this is slow -- it starts a fresh instance of MATLAB for every individual test -- but it is the most robust way to test for issues that can potentially crash MATLAB.  Currently, the make test script is setup to send a summary of the success / failures to our continuous integration server after it finishes all of the jobs.  This was our internal setup, and has been left there for now so that we can help you debug your installations.
 
 If you have problems, please check the [[FAQ]].  If the solution is not there, or if you discover something missing from our installation instructions or lists of prerequisites, then please [file an issue](https://github.com/RobotLocomotion/drake/issues/new) and label it as <em>installation</em>.
 
