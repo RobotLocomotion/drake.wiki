@@ -1,5 +1,4 @@
-
-<h3>Installing prerequisites</h3>
+### Installing prerequisites
 
 We have provided some scripts to simplify the installation of prerequisites.  However, we do assume that you have already installed 
 * XQuartz / X11
