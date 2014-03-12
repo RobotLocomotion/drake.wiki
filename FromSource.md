@@ -27,7 +27,11 @@ where <code>[distro]</code> is one of
 
 ### Build the collection
 
-<code>cd</code> into your collection and run <code>make</code>.  Note that, following the pods guidelines, make will automatically perform a local installation which should be sufficient for your uses.  
+```
+cd drake-distro
+make
+```
+Note that, following the pods guidelines, make will automatically perform a local installation which should be sufficient for your uses.  
 
 ### Optional: edit your config files
 
