@@ -1,4 +1,3 @@
-
 <h3>Setting up the MATLAB Compiler</h3>
 
 <p>You will need a C/C++ compiler that is compatible with your MATLAB version.  Run <code>mex -setup</code> at the MATLAB command line to set this up.  We typically use gcc on linux, clang on mac, or the Windows SDK on Windows.
@@ -58,3 +57,5 @@ Note that this is slow -- it starts a fresh instance of matlab for every individ
 
 <p>
 <p>
+If you have problems, please check the [[FAQ]].  If the solution is not there, or if you discover something missing from our installation instructions or lists of prerequisites, then please [file an issue](https://github.com/RobotLocomotion/drake/issues/new) and label it as <em>installation</em>.
+
