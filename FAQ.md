@@ -42,5 +42,5 @@ typedef char16_t CHAR16_T;
 
 ```
 /*typedef char16_t CHAR16_T;*/
-typedef UINT16_t CHAR16_T;
+typedef UINT16_T CHAR16_T;
 ```
