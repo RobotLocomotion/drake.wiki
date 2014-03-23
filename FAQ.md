@@ -29,3 +29,19 @@ Cause: Matlab's mexopts.sh in the bin folder of your Matlab installation statica
 <a href="http://stackoverflow.com/questions/20294160/matlab-error-regarding-compile-mex-command"> Fix: Replace all occurrences of '10.7' in mexopts.sh by '10.9'. After this, run 'mex -setup' in Matlab and select the option that mentions mexopts.sh (option 1 in my case).</a>
 
 <hr>
+<strong>Q4.</strong> Can't compile mex after upgrading XCode to 5.1 on Mac.
+   http://www.mathworks.com/matlabcentral/answers/121305-mex-cpp-under-matlab-2013b-and-xcode-5-0
+   http://stackoverflow.com/questions/22367516/matlab-mex-compile-error
+
+```
+/Applications/MATLAB_R2012a.app/extern/include/tmwtypes.h:819:9: error: unknown type name 'char16_t'
+typedef char16_t CHAR16_T;
+```
+
+<strong>A4.</strong>
+Ultimately, I decided the best fix was to edit the twmtypes.h file:
+
+```
+/*typedef char16_t CHAR16_T;*/
+typedef UINT16_t CHAR16_T;
+```
