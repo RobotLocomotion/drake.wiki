@@ -38,8 +38,7 @@ Cause: Matlab's mexopts.sh in the bin folder of your Matlab installation statica
 typedef char16_t CHAR16_T;
 ```
 
-<strong>A4.</strong>
-Ultimately, I decided the best fix was to edit the twmtypes.h file:
+<strong>A4.</strong> MATLAB's types are not compatible with the newest version of clang.  Hopefully they will get in sync soon, but for now I've decided the best fix is to edit the twmtypes.h file:
 
 ```
 /*typedef char16_t CHAR16_T;*/
