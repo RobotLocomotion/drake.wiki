@@ -12,7 +12,7 @@ Drake also contains supporting methods for visualization, identification, estima
 
 Drake is implemented using a hierarchy of MATLAB classes which are designed to expose and exploit available structure in input-output dynamical systems.  While some algorithms are available for general nonlinear systems, specialized algorithms are available for polynomial dynamical systems, linear dynamical systems, etc.; many of those algorithms operate <em>symbolically</em> on the governing equations.  The toolbox does a lot of work behind the scenes to make sure that, for instance, feedback or cascade combinations of polynomial systems remain polynomial.  The toolbox also provides a parser that reads Universal Robot Description Format (URDF) files which makes it easy to define and start working with rigid-body dynamical systems.  Drake uses the Simulink solvers for simulation of dynamical systems, and connects with a number of external tools to facilitate design and analysis.  
 
-We hope you find this tool useful.   Please engage us <a href="https://github.com/RobotLocomotion/drake/issues">via the issues tool</a> with comments, questions, success stories, and frustrations.  
+We hope you find this tool useful.   Please engage us <a href="https://github.com/RobotLocomotion/drake/issues">via the issues tool</a> with comments, questions, success stories, and frustrations.  And please contribute your best bug fixes, features, and examples!
 
 <strong>Requirements:</strong>
 <ul>
