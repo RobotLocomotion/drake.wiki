@@ -14,6 +14,18 @@ Drake is implemented using a hierarchy of MATLAB classes which are designed to e
 
 We hope you find this tool useful.   Please engage us <a href="https://github.com/RobotLocomotion/drake/issues">via the issues tool</a> with comments, questions, success stories, and frustrations.  And please contribute your best bug fixes, features, and examples!
 
+<strong>Citing Drake:</strong>
+
+If you would like to cite Drake in your academic publications, we suggest the following BibTeX citation:
+```
+@misc{drake,
+ author = "Russ Tedrake",
+ title = "Drake: A planning, control, and analysis toolbox for nonlinear dynamical systems",
+ year = 2014,
+ url = "http://drake.mit.edu"
+}
+```
+
 <strong>Requirements:</strong>
 <ul>
   <li> MATLAB version 7.6 or above 
