@@ -10,7 +10,7 @@ The PDF in the source directory [doc/drake.urdf](https://github.com/RobotLocomot
 
 <h3>Doxygen</h3>
 
-We maintain an up-to-date copy of the Doxygen documentation for Drake [here](http://rusty-drake.csail.mit.edu/docs/). You'll find the code structure and annotation here, and if you're looking for a specific method, attribute, etc., this is the place to look.
+We maintain an up-to-date copy of the Doxygen documentation for Drake [here](http://drake002.csail.mit.edu/doxygen/html/). You'll find the code structure and annotation here, and if you're looking for a specific method, attribute, etc., this is the place to look.
 
 <h3>URDF Reference</h3>
 
