@@ -13,6 +13,10 @@ We have attempted to automate the installation of the remaining prerequisites fo
 - run `cygwin-setup -q -P make` to install gnu make
 - do `cd drake-distro`, then run `make install_prereqs_cygwin` to install pod-specific dependencies using the cygwin installer.
 
+### Setting up your shell environment
+
+
+
 --------
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
