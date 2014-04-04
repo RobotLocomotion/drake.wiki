@@ -4,7 +4,7 @@ Note: These instructions assume that you have followed the instructions [here](F
 
 ### Installing prerequisites
 
-
+- Install [Java's JDK](http://www.oracle.com/technetwork/java/javase/downloads/), and add the executable directory, e.g. `C:\Program Files\Java\jdk1.7.0_51\bin` to your [system path](http://www.java.com/en/download/help/path.xml). 
 
 
 --------
