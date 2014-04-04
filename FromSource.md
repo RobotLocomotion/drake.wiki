@@ -6,7 +6,7 @@ Make sure that the MATLAB executable is in your path.  (e.g., typing <code>matla
 
 ### Getting Drake
 
-Drake is compliant with the <a href="http://sourceforge.net/p/pods/home/Home/">PODs</a> software development guidelines.  For convenience, we have created pods or wrapper pods for most of the prerequisites, externals, and solvers that you might want to use with Drake.  Some of these will require you to have access to the software licenses.  
+Drake is compliant with the <a href="http://sourceforge.net/p/pods/home/Home/">PODs</a> software development guidelines.  For convenience, we have created pods or wrapper pods for most of the prerequisites, externals, and solvers that you might want to use with Drake.  Some of these will require you to have access to the software licenses.  Note: On Windows, we recommend that you install <code>git</code> through cygwin, because this version plays better with cygwin's handling of cross-platform line feeds.
 
 ```
 git clone https://github.com/RobotLocomotion/drake-distro.git --recursive -b [distro]
