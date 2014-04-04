@@ -15,7 +15,17 @@ We have attempted to automate the installation of the remaining prerequisites fo
 
 ### Setting up your shell environment
 
+- Manually edit your cygwin.bat (`c:\cygwin64\cygwin.bat` on win64) to mimic the following:
 
+```
+@echo off
+
+C:
+chdir C:\cygwin64\bin
+call "C:\Users\Russ Tedrake\AppData\Roaming\MathWorks\MATLAB\R2013b\mexopts.bat" > NUL:
+
+start mintty.exe c:\cygwin64\bin\bash --login -i
+```
 
 --------
 
