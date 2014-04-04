@@ -7,7 +7,10 @@ Note: These instructions assume that you have followed the instructions [here](F
 - Install [Java's JDK](http://www.oracle.com/technetwork/java/javase/downloads/) and add the executable directory, e.g. `C:\Program Files\Java\jdk1.7.0_51\bin` to your [system path](http://www.java.com/en/download/help/path.xml). 
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html). Note: [we recommend that you do not install the cygwin version of cmake](https://www.mail-archive.com/cmake@cmake.org/msg14286.html) if you are using the Windows SDK or Microsoft Visual Studio as your compiler.
 
-- Download the [Cygwin installation executable](http://www.cygwin.com/install.html), and save it to a file named cygwin-setup.exe somewhere in your path.
+We have attempted to automate the installation of the remaining prerequisites for you, using the cygwin installer.  To use this, simply:
+- download the [Cygwin installation executable](http://www.cygwin.com/install.html), and save it to a file named cygwin-setup.exe somewhere in your path.
+- run `cygwin-setup -q -P make` to install gnu make
+- `cd drake-distro`, then run `make install_prereqs_cygwin` to install pod-specific dependencies using the cygwin installer.
 
 --------
 
