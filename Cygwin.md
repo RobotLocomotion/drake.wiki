@@ -27,7 +27,7 @@ call "C:\Users\Russ Tedrake\AppData\Roaming\MathWorks\MATLAB\R2013b\mexopts.bat"
 
 start mintty.exe c:\cygwin64\bin\bash --login -i
 ```
-Note: You can find the path to your mexopts.bat by running `mex.bat -v` at the cygwin command line.
+Note: You can find the path to your `mexopts.bat` file by running `mex.bat -v` at the cygwin command line.
 
 TODO: MATLAB changed their mex interface considerably with R2014a.  It appears there is no longer a mexopts.bat.  Will have to update these instructions for these newer versions.
 
