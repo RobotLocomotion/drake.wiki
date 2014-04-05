@@ -16,6 +16,7 @@ We have attempted to automate the installation of the remaining prerequisites fo
 
 ### Setting up your shell environment
 
+- Here we assume that you are starting your cygwin shells by calling, e.g. `c:\cygwin64\cygwin.bat` (not by starting mintty.exe directly).  You may have a desktop icon for `mintty.exe`, which you should redirect back to `cygwin.bat`. 
 - Manually edit your cygwin.bat (`c:\cygwin64\cygwin.bat` on win64) to mimic the following:
 
 ```
