@@ -1,4 +1,5 @@
 This is a draft that is coming online.  See [[https://github.com/RobotLocomotion/drake/issues/42]]
+I have currently only tested it with the `minimal` and `lcm` distrobutions.
 
 Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the Windows SDK), to MATLAB to your system path, and to checkout drake.
 
@@ -26,6 +27,7 @@ call "C:\Users\Russ Tedrake\AppData\Roaming\MathWorks\MATLAB\R2013b\mexopts.bat"
 
 start mintty.exe c:\cygwin64\bin\bash --login -i
 ```
+TODO: MATLAB changed their mex interface considerably with R2014a.  It appears there is no longer a mexopts.bat.  Will have to update these instructions for these newer versions.
 
 --------
 
