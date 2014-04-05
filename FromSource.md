@@ -1,6 +1,6 @@
 ### Setting up the MATLAB Compiler
 
-You will need a C/C++ compiler that is compatible with your MATLAB version.  Run <code>mex -setup</code> at the MATLAB command line to set this up.  We typically use gcc on linux, clang on mac, or the Windows SDK on Windows.
+You will need a C/C++ compiler that is compatible with your MATLAB version.  Run <code>mex -setup</code> at the MATLAB command line to set this up.  We typically use gcc on linux, clang on mac, or the [Windows SDK](http://msdn.microsoft.com/en-us/windows/desktop/aa904949.aspx) on Windows.
 
 Make sure that the MATLAB executable is in your path.  (e.g., typing <code>matlab</code> at the system command line should start an instance of MATLAB).  For example, on Mac you might consider <code>sudo ln -s /Applications/MATLAB_2014a.app/bin/matlab /usr/bin</code>, or you can actually add the MATLAB/bin directory to your system path.  On windows, you should <a href="http://www.java.com/en/download/help/path.xml">edit your path environment variable</a> to include e.g. <code>C:\Program Files\MATLAB\R2014a\bin</code>.
 
