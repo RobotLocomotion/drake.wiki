@@ -1,5 +1,5 @@
-This is a draft that is coming online.  See [[https://github.com/RobotLocomotion/drake/issues/42]]
-I have currently only tested it with the `minimal` and `lcm` distrobutions.
+This is a draft that is coming online.  See [[https://github.com/RobotLocomotion/drake/issues/42]].
+I have currently only tested it with the `minimal` and `lcm` distributions.
 
 Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the Windows SDK), to MATLAB to your system path, and to checkout drake.
 
