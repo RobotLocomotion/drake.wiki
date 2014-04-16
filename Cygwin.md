@@ -34,4 +34,15 @@ TODO: MATLAB changed their mex interface considerably with R2014a.  It appears t
 
 --------
 
+### Building LCM (not required for drake-distro "minimal")
+
+The LCM build still requires one step of manual intervention.  First, do
+```
+cd drake-distro/lcm
+make
+```
+This will (likely) fail at the lcm-java saying that it can't find the executable.  Manually edit the file `drake-distro/lcm/lcm-1.0.0/Makefile`.  Find the definitions for the variables JAR and JAVAC, and put quotes around the string (e.g. `JAR = "c:\Program Files\..."`).  Then `make clean` and `make`.
+
+---------
+
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
