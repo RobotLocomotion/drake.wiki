@@ -9,7 +9,7 @@ Note: These instructions assume that you have followed the instructions [here](F
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html). Note: [we recommend that you do not install the cygwin version of cmake](https://www.mail-archive.com/cmake@cmake.org/msg14286.html) if you are using the Windows SDK or Microsoft Visual Studio as your compiler.  Say yes when the CMake installer offers to add itself to your system path.
 
 We have attempted to automate the installation of the remaining prerequisites for you, using the cygwin installer.  To use this, simply:
-- download the [Cygwin installation executable](http://www.cygwin.com/install.html), and save it to a file named cygwin-setup.exe somewhere in your path.
+- download the [Cygwin installation executable](http://www.cygwin.com/install.html), and save it to a file named cygwin-setup.exe somewhere in your path (for instance `C:\cygwin64\usr\local\bin`)
 - startup a new cygwin shell with administrator privileges (using a right-click on windows 8).  
 - run `cygwin-setup -q -P make` to install gnu make
 - do `cd drake-distro`, then run `make install_prereqs_cygwin` to install pod-specific dependencies using the cygwin installer.
