@@ -41,7 +41,7 @@ The LCM build still requires one step of manual intervention.  First, do
 cd drake-distro/lcm
 make
 ```
-This will (likely) fail at the lcm-java saying that it can't find the executable.  Manually edit the file `drake-distro/lcm/lcm-1.0.0/Makefile`.  Find the definitions for the variables JAR and JAVAC, and put quotes around the string (e.g. `JAR = "c:\Program Files\..."`).  Then `make clean` and `make`.
+This will (likely) fail at the lcm-java saying that it can't find the executable.  Manually edit the file `drake-distro/lcm/lcm-1.0.0/lcm-java/Makefile`.  Find the definitions for the variables JAR and JAVAC, and put quotes around the string (e.g. `JAR = "/c/cygdrive/Program Files/jdk1.8.0/bin/jar"`).  Then `make clean` and `make`.
 
 ---------
 
