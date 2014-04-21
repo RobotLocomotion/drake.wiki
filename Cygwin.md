@@ -25,7 +25,7 @@ fi
 
 eval `~/drake-distro/drake/util/mex_cygwin_env.pl` 
 ```
-Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`.
+Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`).  This is a standard environment variable that is not passed through to SSH by default.
 
 TODO: MATLAB changed their mex interface considerably with R2014a.  It appears there is no longer a mexopts.bat.  Will have to update these instructions for these newer versions.
 
