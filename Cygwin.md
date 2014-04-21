@@ -16,19 +16,16 @@ We have attempted to automate the installation of the remaining prerequisites fo
 
 ### Setting up your shell environment
 
-- Here we assume that you are starting your cygwin shells by calling, e.g. `c:\cygwin64\cygwin.bat` (not by starting mintty.exe directly).  You may have a desktop icon for `mintty.exe`, which you should redirect back to `cygwin.bat`. 
-- Manually edit your cygwin.bat (`c:\cygwin64\cygwin.bat` on win64) to mimic the following:
+- Edit (or create) a `~/.bashrc` file and add the following lines to the bottom:
 
 ```
-@echo off
+if [ "$SSH_TTY" ]; then
+  export PROCESSOR_ARCHITECTURE="AMD64"
+fi
 
-C:
-chdir C:\cygwin64\bin
-call "C:\Users\Russ Tedrake\AppData\Roaming\MathWorks\MATLAB\R2013b\mexopts.bat" > NUL:
-
-start mintty.exe c:\cygwin64\bin\bash --login -i
+eval `~/drake-distro/drake/util/mex_cygwin_env.pl` 
 ```
-Note: You can find the path to your `mexopts.bat` file by running `mex.bat -v` at the cygwin command line.
+Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`.
 
 TODO: MATLAB changed their mex interface considerably with R2014a.  It appears there is no longer a mexopts.bat.  Will have to update these instructions for these newer versions.
 
