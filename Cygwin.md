@@ -5,7 +5,6 @@ Note: These instructions assume that you have followed the instructions [here](F
 
 ### Installing prerequisites
 
-- Install [Visual Studio Express](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs)
 - Install [Java's JDK](http://www.oracle.com/technetwork/java/javase/downloads/) and add the executable directory, e.g. `C:\Program Files\Java\jdk1.7.0_51\bin` to your [system path](http://www.java.com/en/download/help/path.xml). 
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html). Note: [we recommend that you do not install the cygwin version of cmake](https://www.mail-archive.com/cmake@cmake.org/msg14286.html) if you are using the Windows SDK or Microsoft Visual Studio as your compiler.  Say yes when the CMake installer offers to add itself to your system path.
 
@@ -31,6 +30,8 @@ Note: You should update the PROCESS_ARCHITECTURE for your system (you can find i
 --------
 
 ### Building LCM (not required for drake-distro "minimal")
+
+- Install [Visual Studio Express](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs) - Windows Desktop edition (or can I get away with Windows edition?).  Needed for LCM.
 
 The LCM build still requires one step of manual intervention.  First, do
 ```
