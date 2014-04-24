@@ -35,7 +35,7 @@ The LCM build still require manual intervention.
 
 - Install Visual Studio Express 2010 (or 2013)
 - Install GTK components
-  - Download the [GTK3 All-in-one bundle](http://win32builder.gnome.org/gtk+-bundle_3.6.4-20130921_win32.zip). This includes all the needed dependencies.
+  - Download the [GTK3 All-in-one bundle](http://www.gtk.org/download/). This includes all the needed dependencies.
   - Extract
   - Copy the `.dll` files from `<GTK root>\bin` to `<GTK root>\lib`. LCM will look for them there.
 - Edit system environment variables
