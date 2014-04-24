@@ -31,15 +31,21 @@ Note: You should update the PROCESS_ARCHITECTURE for your system (you can find i
 
 ### Building LCM (not required for drake-distro "minimal")
 
-- NOT ACTUALLY REQUIRED: Install [Visual Studio Express](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs) - Windows Desktop edition (or can I get away with Windows edition?). 
-- Install [MSBuild](http://www.microsoft.com/en-us/download/details.aspx?id=40760).
+The LCM build still require manual intervention.  
 
-The LCM build still requires one step of manual intervention.  First, do
-```
-cd drake-distro/lcm
-make
-```
-This will (likely) fail at the lcm-java saying that it can't find the executable.  Manually edit the file `drake-distro/lcm/lcm-1.0.0/lcm-java/Makefile`.  Find the definitions for the variables JAR and JAVAC, and put quotes around the string (e.g. `JAR = "/c/cygdrive/Program Files/jdk1.8.0/bin/jar"`).  Then `make clean` and `make`.
+- Install Visual Studio Express 2010 (or 2013)
+- Install GTK components
+  - Download the [GTK3 All-in-one bundle](http://win32builder.gnome.org/gtk+-bundle_3.6.4-20130921_win32.zip). This includes all the needed dependencies.
+  - Extract
+  - Copy the `.dll` files from `<GTK root>\bin` to `<GTK root>\lib`. LCM will look for them there.
+- Edit system environment variables
+  - Create a new variable `GLIB_PATH` with value `<GTK root>`
+  - Add `<GTK root>` to Path
+- Build LCM
+  - Open <drake-distro>/lcm/lcm-1.0.0/WinSpecific/LCM.sln with Visual Studio
+  - Switch to "Release" mode
+  - Build the solution
+- Copy files to <drake-distro>/build/
 
 ---------
 
