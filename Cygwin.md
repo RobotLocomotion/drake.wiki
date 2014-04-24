@@ -31,7 +31,8 @@ Note: You should update the PROCESS_ARCHITECTURE for your system (you can find i
 
 ### Building LCM (not required for drake-distro "minimal")
 
-- Install [Visual Studio Express](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs) - Windows Desktop edition (or can I get away with Windows edition?).  Needed for LCM.
+- NOT ACTUALLY REQUIRED: Install [Visual Studio Express](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs) - Windows Desktop edition (or can I get away with Windows edition?). 
+- Install [MSBuild](http://www.microsoft.com/en-us/download/details.aspx?id=40760).
 
 The LCM build still requires one step of manual intervention.  First, do
 ```
