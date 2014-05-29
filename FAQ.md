@@ -44,3 +44,10 @@ typedef char16_t CHAR16_T;
 /*typedef char16_t CHAR16_T;*/
 typedef UINT16_T CHAR16_T;
 ```
+
+<hr>
+<strong>Q4.</strong> Drake tells me I don't have Simulink 3D Animation Toolbox, but I'm sure that I do!
+
+<strong>A3.</strong> You might have to actually tell MATLAB to install the tool, running `vrinstall` in MATLAB.  On windows, use `vrinstall -install editor`.
+
+
