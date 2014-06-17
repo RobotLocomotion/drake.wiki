@@ -1,5 +1,5 @@
 [[Home]] <br>
-[[Gallery]] <br>
+[Gallery](http://groups.csail.mit.edu/locomotion/drake/gallery.html) <br>
 [[Documentation]] <br>
 * [[Installation and QuickStart]] 
 * [Conceptual Overview PDF](https://github.com/RobotLocomotion/drake/raw/master/doc/drake.pdf)
