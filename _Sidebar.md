@@ -1,7 +1,7 @@
-[[Home]]
-[[Gallery]]
-[[Installation and QuickStart]]
-[[Documentation]]
-[[FAQ]]
-[[Upcoming Features]]
+[[Home]] <br>
+[[Gallery]] <br>
+[[Installation and QuickStart]] <br>
+[[Documentation]] <br>
+[[FAQ]] <br>
+[[Upcoming Features]] <br>
 
