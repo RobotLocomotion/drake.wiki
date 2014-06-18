@@ -5,5 +5,8 @@ The following features are not yet fully integrated, but are either partially im
 * Footstep planning.  (Porting over Team MIT's code from Atlas)
 * Quadruped examples.
 * Grasping examples.
+* Improved 3D visualizer + interface (replacing BotVis).  (porting over Pat Marion's gui from DRC)
+* Support for rigidbody distro on windows
+* Precompiled releases (all platforms)
 * Contact force/torque sensors
 * Automatic hybrid rigid-body dynamics from URDF
