@@ -3,7 +3,7 @@
 [[Documentation]] <br>
 * [[Installation and QuickStart]] 
 * [Conceptual Overview PDF](https://github.com/RobotLocomotion/drake/raw/master/doc/drake.pdf)
-* [Doxygen](http://drake002.csail.mit.edu/doxygen/html/)
+* [Doxygen](http://drake002.csail.mit.edu/drake/doxygen/)
 * [URDF Reference](http://rusty-drake.csail.mit.edu/docs/drakedocs/urdf/drakeURDF.html)
 
 [[FAQ]] <br>
