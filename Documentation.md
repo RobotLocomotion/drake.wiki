@@ -15,3 +15,8 @@ We maintain an up-to-date copy of the Doxygen documentation for Drake [here](htt
 <h3>URDF Reference</h3>
 
 [This HTML document](http://drake002.csail.mit.edu/drake/urdf/drakeURDF.html) explains how Unified Robot Description Format (URDF) files work in Drake.  This documentation is automatically generated from the XML Schema located the source directory under doc/drakeURDF.xsd .
+
+<h3>Video tutorials</h3>
+
+Check out the [[Video tutorials]] page for a handful of short screencasts which demonstrate specific capabilities.
+
