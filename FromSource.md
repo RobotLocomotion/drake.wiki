@@ -31,7 +31,8 @@ where <code>[distro]</code> is one of
 cd drake-distro
 make
 ```
-Note that, following the pods guidelines, make will automatically perform a local installation which should be sufficient for your uses.  **DO NOT USE `sudo make`**.  Just `make` is sufficient, and will prevent problems later.
+**NOTE: DO NOT USE `sudo make`**
+Following the pods guidelines, make will automatically perform a local installation which should be sufficient for your uses.  Just `make` is sufficient, and will prevent problems later.
 
 ### Optional: edit your config files
 
