@@ -46,12 +46,12 @@ typedef UINT16_T CHAR16_T;
 ```
 
 <hr>
-<strong>Q4.</strong> Drake tells me I don't have Simulink 3D Animation Toolbox, but I'm sure that I do!
+<strong>Q5.</strong> Drake tells me I don't have Simulink 3D Animation Toolbox, but I'm sure that I do!
 
-<strong>A4.</strong> You might have to actually tell MATLAB to install the tool, running `vrinstall` in MATLAB.  On windows, use `vrinstall -install editor`.
+<strong>A5.</strong> You might have to actually tell MATLAB to install the tool, running `vrinstall` in MATLAB.  On windows, use `vrinstall -install editor`.
 
 <hr>
-<strong>Q5.</strong> Undefined symbol "___sincos_stret" on Mac.  
+<strong>Q6.</strong> Undefined symbol "___sincos_stret" on Mac.  
 
-<string>A5.</strong> This is an optization in the XCode 5.  Update your mexopts.sh to make sure your MACOSX_DEPLOYMENT_TARGET is set to 10.9.  (It's best to just search and replace 10.8 for 10.9)
+<strong>A6.</strong> This is an optization in the XCode 5.  Update your mexopts.sh to make sure your MACOSX_DEPLOYMENT_TARGET is set to 10.9.  (It's best to just search and replace 10.8 for 10.9)
 
