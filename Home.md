@@ -7,6 +7,7 @@ Drake ("dragon" in Middle English) is a toolbox written by the <a href="http://g
   <li> Perform trajectory and feedback-motion planning for complicated (nonlinear, underactuated) dynamical systems, or
   <li> Compute invariant "funnels" along trajectories (derived from your own motion planning software) for robust motion planning.  
   <li> Explore your own algorithms using Drake's implementations of model robot systems from legged locomotion, aerial vehicles, and underactuated robotics.
+  <li> Contribute your algorithms to a public open-source codebase to make them easily accessible by others.
 </ul>
 Drake also contains supporting methods for visualization, identification, estimation, and even hardware interfaces; making it our complete robotics software package.  It has been used by the Robot Locomotion Group and our collaborators, and provides the complete planning and control backend for [MIT's entry into the DARPA Robotics Challenge](http://drc.mit.edu).  Now we are attempting to open up the code to the broader community.  
 
