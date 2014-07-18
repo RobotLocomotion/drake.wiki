@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/wiki/RobotLocomotion/drake/images/logo_w_text.jpg" height=200/>
+<img src="https://raw.github.com/wiki/RobotLocomotion/drake/images/logo_w_text.jpg" height=250/>
 
 Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http://groups.csail.mit.edu/locomotion/">Robot Locomotion Group</a> at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). It is a collection of tools for analyzing the dynamics of our robots and building control systems for them in MATLAB.  It deals with general nonlinear systems (including hybrid systems), but also contains specialized tools for multi-link rigid-body dynamics with contact.   You might want to use Drake in your own research in order to, for example:
 <ul>
