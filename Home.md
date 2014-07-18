@@ -1,4 +1,4 @@
-<table border="0"> <tr><td height=200><img src="https://raw.github.com/wiki/RobotLocomotion/drake/images/logo.jpg" height=190> </td><td valign=top> <h1>Drake</b></h1> <b> <i>A planning, control, and analysis toolbox for nonlinear dynamical systems </i></b> </td></tr></table>
+<img src="https://raw.github.com/wiki/RobotLocomotion/drake/images/logo_w_text.jpg" height=200/>
 
 Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http://groups.csail.mit.edu/locomotion/">Robot Locomotion Group</a> at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). It is a collection of tools for analyzing the dynamics of our robots and building control systems for them in MATLAB.  It deals with general nonlinear systems (including hybrid systems), but also contains specialized tools for multi-link rigid-body dynamics with contact.   You might want to use Drake in your own research in order to, for example:
 <ul>
@@ -29,13 +29,13 @@ If you would like to cite Drake in your academic publications, we suggest the fo
 
 <strong>Requirements:</strong>
 <ul>
-  <li> MATLAB version 7.6 or above 
-  <li> Simulink 
+  <li> MATLAB version 7.6 or above
+  <li> Simulink
 </ul>
 
 <strong>Next steps:</strong>
 <ul>
-<li>Visit the [[Installation and QuickStart]]  page to get started. 
+<li>Visit the [[Installation and QuickStart]]  page to get started.
 <li>Visit the [[FAQ]] for answers to common questions.
 <li>Visit the [[Documentation]] page for the more complete documentation.
 </ul>
