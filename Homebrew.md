@@ -7,7 +7,7 @@ Then run the following
 ```
 cd drake-distro
 brew update
-./install_prereqs.sh
+./install_prereqs.sh homebrew
 ```
 
 You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
