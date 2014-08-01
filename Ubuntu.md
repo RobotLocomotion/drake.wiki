@@ -3,7 +3,7 @@ We have provided some scripts to simplify the installation of prerequisites.  Si
 ```
 cd drake-distro
 sudo apt-get update
-sudo ./install_prereqs.sh
+sudo ./install_prereqs.sh ubuntu
 ```
 
 You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
