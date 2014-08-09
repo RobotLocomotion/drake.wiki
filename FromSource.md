@@ -37,7 +37,9 @@ Following the pods guidelines, make will automatically perform a local installat
 
 ### Optional: edit your config files
 
-Add <code>drake-distro/build/config/pods_setup_all.sh</code> to your <code>.bashrc</code>.  Add <code>drake-distro/build/matlab</code> to your MATLAB startup path.  Or use the <code>addpath_pods</code> script.
+You may want to add <code>drake-distro/build/matlab</code> to your MATLAB startup path.  Alternatively you can call the <code>addpath_pods</code> script (in the <code>drake-distro</code> root folder) from your <code>startup.m</code> (this will check the current directory and parent directories for a <code>build/matlab</code> directory to add to your path, which is more robust if you have multiple copies of drake on your machine).
+
+Some of the packaged solvers require environment variables to be set in your shell (depending on which distribution you have installed).  If, after building, you see the file <code>drake-distro/build/config/pods_setup_all.sh</code>, then you can consider calling it in your <code>.bashrc</code>.  
 
 ### Test your installation
 
