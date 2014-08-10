@@ -36,6 +36,7 @@ Note: Many of the files in the repository were written before this style guide, 
 * Filenames for any other .cpp and .h files are under_scored.
 * Header files should only include other header files if they are absolutely necessary for that header.
 * No template instantiations in header files.
+* Prefer a single mex access method (e.g. with an integer COMMAND as the first argument) to many mex function, to reduce shared memory complexity, file size, and compile time.
 
 ### In JAVA:
 * Every class and method should have a brief _javadoc_ associated with it.
@@ -47,7 +48,7 @@ Note: Many of the files in the repository were written before this style guide, 
 * Variable names in LCM types follow the rules above.
 
 
-### Version number
+### Version numbers
 
 We'll adopt the following convention for version numbers in Drake:  The version number will have the format W.X.Y.Z where
 - W = major release number
