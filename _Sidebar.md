@@ -5,6 +5,7 @@
 * [Conceptual Overview PDF](https://github.com/RobotLocomotion/drake/raw/master/doc/drake.pdf)
 * [Doxygen](http://drake002.csail.mit.edu/drake/doxygen/)
 * [URDF Reference](http://drake002.csail.mit.edu/drake/urdf/drakeURDF.html)
+* [[Code Style Guide]]
 * [[Video Tutorials]]
 
 [[FAQ]] <br>
