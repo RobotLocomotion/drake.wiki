@@ -12,8 +12,6 @@ by underscores.
 - ALL_CAPITALS: All capital letters, with words separated by underscores.
 
 Note: Many of the files in the repository were written before this style guide, or did not follow it precisely.  If you find style errors, go ahead and change it and submit a pull request.  
-- In General:
-  * Robot Names are CamelCased.
 - In MATLAB:
   * Always prefer long, human-readable variable/method/class names to short acronyms.
   * Class names (and therefore class filenames/directories) are CamelCased
@@ -42,7 +40,6 @@ Note: Many of the files in the repository were written before this style guide, 
    e.g.: package drake.examples.Pendulum
 - In LCM:
   * LCM types are under_scored with a leading lcmt_ added. If the type is specific to a particular robot, then it begins with lcmt_robotname_.
-  * Channel names are under_scored, and ALWAYS begin with `robotname_`. Although robotnames are CamelCased, their use in LCM channels and types should be all lowercase
   * Variable names in LCM types follow the rules above.
 
 
