@@ -41,3 +41,20 @@ Note: Many of the files in the repository were written before this style guide, 
   * LCM types are under_scored with a leading lcmt_ added. If the type is specific to a particular robot, then it begins with lcmt_robotname_.
   * Channel names are under_scored, and ALWAYS begin with `robotname_`. Although robotnames are CamelCased, their use in LCM channels and types should be all lowercase
   * Variable names in LCM types follow the rules above.
+
+
+### Version number
+
+We'll adopt the following convention for version numbers in Drake:  The version number will have the format W.X.Y.Z where
+- W = major release number
+- X = minor release number
+- Y = development stage*
+- Z = build
+
+* Development stage is one of four values:
+- 0 = alpha (buggy, not for use)
+- 1 = beta (mostly bug-free, needs more testing)
+- 2 = release candidate (rc) (stable)
+- 3 = release
+Z (build) is optional. This is probably not needed but could just refer to the revision of
+the repo at the time of snapshot. Numbered versions should be referenced via tags.
