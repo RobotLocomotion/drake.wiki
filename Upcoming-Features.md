@@ -4,7 +4,6 @@ The following features are not yet fully integrated, but are either partially im
 * Precompiled releases (all platforms)
 * Quadruped examples.
 * Grasping and Manipulation examples.
-
 * [Quaternion floating-base dynamics](https://github.com/RobotLocomotion/drake/issues/18)
 * Support for full rigidbody distro on windows
 * Automatic hybrid rigid-body dynamics from URDF
