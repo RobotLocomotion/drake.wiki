@@ -6,5 +6,4 @@ The following features are not yet fully integrated, but are either partially im
 * Grasping and Manipulation examples.
 * Support for full rigidbody distro on windows
 * Precompiled releases (all platforms)
-* Contact force/torque sensors
 * Automatic hybrid rigid-body dynamics from URDF
