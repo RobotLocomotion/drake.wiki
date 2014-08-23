@@ -8,4 +8,9 @@ Any github issue attached to this main drake repository can add logic in it's de
 - `test_output` - the full matlab console output from this test (which can be searched for keywords as necessary)
 The logic should be as discriminating as possible to make sure that we only catch exactly the tests which are really triggered by the current issue.  
 
+For example:
+```Matlab
+<matlab_test>is_segfault && strcmp(test_name,'examples/Atlas/test/runAtlasWalkingTestMex')</matlab_test>
+```
+
 The build server will only check issues for *open* issues.  Once an issue has been closed it will no longer count as known.
