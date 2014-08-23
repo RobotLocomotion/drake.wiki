@@ -1,4 +1,4 @@
-We should absolutely aim for every unit/regression test to pass on every build.  But if we do find issues with the code, then it is better to add a (failing) test to the build server than to pretend the failure does not exist.  To help keep the signal to noise ratio, we have implemented a simple "known issue" logic on the build server.  
+We should absolutely aim for every unit/regression test to pass on every build.  But if we do find issues with the code, then it is better to add a (failing) test to the build server than to pretend the failure does not exist.  To help keep the signal-to-noise ratio high, we have implemented a simple "known issue" logic on the build server.  
 
 Any github issue attached to this main drake repository can add logic in it's description / initial comment field by adding a `<matlab_test>` xml field to the comment which contains a single matlab expression which, when evaluated using `eval` returns true iff the failing unit test was caused by the current issue.  The `eval` statement can make use of the following variables:
 - `test_name` - the name of the test including the directory relative to the drake root folder
