@@ -55,3 +55,12 @@ typedef UINT16_T CHAR16_T;
 
 <strong>A6.</strong> This is an optization in the XCode 5.  Update your mexopts.sh to make sure your MACOSX_DEPLOYMENT_TARGET is set to 10.9.  (It's best to just search and replace 10.8 for 10.9)
 
+
+<hr>
+<strong>Q7.</strong> I'm having trouble trying to install drake on Ubuntu after installing NVidia drivers. I get the error:
+```
+make[5]: *** No rule to make target `/usr/lib/x86_64-linux-gnu/libGL.so', needed by `lib/libbot2-frames-renderers.so.1'.  Stop.
+```
+
+<strong>A7.</strong> You may need to follow these steps:
+http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.html
