@@ -10,7 +10,7 @@ A number of other toolboxes are used by Drake packages.  You can check your curr
 
 You can choose to install a pre-compiled version of Drake, or to build it from source.  The pre-compiled version is much easier to install, but the source version is easier to update and will make it easier for you to contribute your fixes/improvements.  
 
-* [Binary installation (mac, linux, windows) - still in development, minimal distros only so far](FromBinary)
+* [Binary installation (mac, linux, windows)](FromBinary) - note: minimal distros only (so far)
 * [Source installation (mac, linux, windows)](FromSource)
 
 
