@@ -18,7 +18,7 @@ where <code>[distro]</code> is one of
 * <code>rigidbody</code> - drake, spotless, lcm, libbot, bullet, avl, and xfoil (all open-source)
 * <code>master</code> - all of the pods used in drake.  (intended for members of the Robot Locomotion Group only - requires access to our shared licenses.  You must be added to the permissions in github in order to get all of the pods.).
 
-Note: the build process may encounter problems if you have unusual characters like parentheses in the absolute path to the drake-distro directory (see #394).
+Note: the build process may encounter problems if you have unusual characters like parentheses in the absolute path to the drake-distro directory (see [#394](https://github.com/RobotLocomotion/drake/issues/394)).
 
 ### Platform specific instructions
 
