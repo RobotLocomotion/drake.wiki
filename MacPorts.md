@@ -1,6 +1,6 @@
 We have provided some scripts to simplify the installation of prerequisites.  However, we do assume that you have already installed 
 * XQuartz / X11
-* XCode and the command line tools
+* XCode and the command line tools (`xcode-select --install`)
 
 Then run the following
 
