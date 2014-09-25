@@ -20,7 +20,9 @@ where <code>[distro]</code> is one of
 
 Note: the build process may encounter problems if you have unusual characters like parentheses in the absolute path to the drake-distro directory (see [#394](https://github.com/RobotLocomotion/drake/issues/394)).
 
-### Platform specific instructions
+### Mandatory platform specific instructions
+
+Before running build, you will need to follow the instructions for your host system:
 
 * [Mac (using homebrew -- recommended for mac)](Homebrew)
 * [Mac (using macports)](MacPorts)
