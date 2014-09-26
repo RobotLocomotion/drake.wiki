@@ -18,7 +18,7 @@ Finally, add the line
 export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
 ```
 
-to your <code>.bashrc</code>.
+to your <code>.bash_profile</code> or <code>.bashrc</code>.
 
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
