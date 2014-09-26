@@ -8,6 +8,7 @@ Many of the features also use:
 * Control Systems Toolbox
 * Simulink 3D Animation Toolbox
 * Optimization Toolbox (as a fallback alternative to commercial solvers)
+
 A number of other toolboxes are used by some Drake algorithms/examples.  You can check your current MATLAB installation using MATLAB's <code>ver</code> command.  You can check the list of packages used by _any_ example in Drake in the <a href="https://github.com/RobotLocomotion/drake/blob/master/README">README</a>. 
 
 ### Choose an installation method
