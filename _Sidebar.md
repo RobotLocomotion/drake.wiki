@@ -7,6 +7,7 @@
 * [URDF Reference](http://drake002.csail.mit.edu/drake/urdf/drakeURDF.html)
 * [[Code Style Guide]]
 * [[Video Tutorials]]
+* [Lecture Notes](http://people.csail.mit.edu/russt/underactuated/)
 
 [[FAQ]] <br>
 [[Upcoming Features]] <br>
