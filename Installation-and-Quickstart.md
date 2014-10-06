@@ -1,7 +1,7 @@
 ### Installing MATLAB
 
 Drake is a MATLAB-based toolbox.  It requires:
-* MATLAB R2008a (v7.6) or later, R2012a or later recommended
+* MATLAB R2012a or later 
 
 Many of the features also use:
 * Simulink
