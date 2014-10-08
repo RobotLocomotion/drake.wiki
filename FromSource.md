@@ -29,7 +29,7 @@ Before running build, you will need to follow the instructions for your host sys
 * [Ubuntu (using apt-get)](Ubuntu)
 * [Windows (using cygwin)](Cygwin)
 
-(Note: there has been reported success building on Redhat using the Ubuntu installation, and changing `apt-get` to `yum`, but we don't test that here).
+(Note: there has been reported success building on Redhat using the Ubuntu installation instructions, and changing `apt-get` to `yum` inside the `install_prereqs.sh`, but we haven't tested that ourselves).
 
 ### Build the collection
 
