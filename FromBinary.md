@@ -3,9 +3,8 @@ Note: This is brand new and relatively untested.  Please report any issues you h
 Download the appropriate binary release for your platform
 [[https://github.com/RobotLocomotion/drake-distro/releases]]
 
-Extract the zip file into a folder of your choice (mine is called "drake-distro").  Start MATLAB, then at the MATLAB prompt do
+Extract the zip file into a folder of your choice (mine is called "drake-distro").  Start MATLAB, then change directories into the `drake-distro/drake` folder and at the MATLAB prompt do
 ```
-cd(fullfile('drake-distro','drake'))
 addpath_drake
 ```
 Then <code>cd</code> into the examples directories and try some things out.  Here are a few fun ones to get you started:
