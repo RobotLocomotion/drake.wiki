@@ -5,7 +5,8 @@ Download the appropriate binary release for your platform
 
 Extract the zip file into a folder of your choice (mine is called "drake-distro").  Start MATLAB, then at the MATLAB prompt do
 ```
-cd drake-distro/drake
+cd drake-distro
+cd drake
 addpath_drake
 ```
 Then <code>cd</code> into the examples directories and try some things out.  Here are a few fun ones to get you started:
