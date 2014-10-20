@@ -13,3 +13,4 @@ Then <code>cd</code> into the examples directories and try some things out.  Her
 * <code>RimlessWheelPlant.run()</code> in the <code>examples/RimlessWheel</code> directory
 * <code>StateMachineControl.run()</code> in the <code>examples/PlanarMonopodHopper</code> directory
 
+Please note that you will have to run `addpath_drake` each time you start MATLAB, or [add it to your `startup.m`](http://www.mathworks.com/help/matlab/ref/startup.html).
