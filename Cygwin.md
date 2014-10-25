@@ -23,9 +23,16 @@ eval `~/drake-distro/drake/util/mex_cygwin_env.pl`
 ```
 Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`).  This is a standard environment variable that is not passed through to SSH by default.
 
+
+---------
+
+When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
+
+
+
 --------
 
-### Building LCM (not required for drake-distro "minimal")
+### Other handy notes: Building LCM (not required for drake-distro "minimal")
 
 The LCM build still require manual intervention.  
 
@@ -42,7 +49,3 @@ The LCM build still require manual intervention.
   - Switch to "Release" mode
   - Build the solution
 - Copy files to <drake-distro>/build/
-
----------
-
-When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
