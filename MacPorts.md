@@ -12,5 +12,10 @@ sudo ./install_prereqs.sh macports
 
 You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
 
+Finally, add the line
+```
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
+```
+to your `.bash_profile` or `.bashrc`.
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
