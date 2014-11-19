@@ -32,7 +32,14 @@ When you're done with these platform-specific steps, return to [Source Installat
 
 --------
 
-### Other handy notes: Building LCM (not required for drake-distro "minimal")
+### Other handy notes: 
+
+### To compile Fortran pods (e.g. snopt, avl, xfoil, ...)
+- I believe you need Visual Studio (not just Visual C++).  I installed Visual Studio 10 (full version, which requires the license, but Express will *probably* work)
+- Installed Intel Parallel Studio XE Cluster (for ifort compiler, requires a license). 
+- Note: would have loved to use gfortran, but my understanding is that it is fundamentally not compatible with the rest of the visual studio building tools.
+
+#### Building LCM (not required for drake-distro "minimal")
 
 The LCM build still require manual intervention.  
 
