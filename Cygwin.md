@@ -38,6 +38,7 @@ When you're done with these platform-specific steps, return to [Source Installat
 - I believe you need Visual Studio (not just Visual C++).  I installed Visual Studio 10 (full version, which requires the license, but Express will *probably* work)
 - Installed Intel Parallel Studio XE Cluster (for ifort compiler, requires a license). 
 - Note: would have loved to use gfortran, but my understanding is that it is fundamentally not compatible with the rest of the visual studio building tools.
+- now that I have so many compilers installed on my machine, I had to add `export CMAKE_FLAGS='-G "Visual Studio 10 Win64"'` to my `~/.bashrc` to make sure it was running the correct generator.
 
 #### Building LCM (not required for drake-distro "minimal")
 
