@@ -34,13 +34,13 @@ When you're done with these platform-specific steps, return to [Source Installat
 
 ### Other handy notes: 
 
-### To compile Fortran pods (e.g. snopt, avl, xfoil, ...)
+#### To compile Fortran pods (e.g. snopt, avl, xfoil, ...)
 - I believe you need Visual Studio (not just Visual C++).  I installed Visual Studio 10 (full version, which requires the license, but Express will *probably* work)
 - Installed Intel Parallel Studio XE Cluster (for ifort compiler, requires a license). 
 - Note: would have loved to use gfortran, but my understanding is that it is fundamentally not compatible with the rest of the visual studio building tools.
 - now that I have so many compilers installed on my machine, I had to add `export CMAKE_FLAGS='-G "Visual Studio 10 Win64"'` to my `~/.bashrc` to make sure it was running the correct generator.
 
-### To disable the debug question everytime matlab crashes running unit tests
+#### To disable the debug question everytime matlab crashes running unit tests
 From a DOS prompt
 ```
 reg add "HKCU\Software\Microsoft\Windows\Windows Error Reporting\ExcludedApplications" /v "MATLAB.exe" /t REG_SZ /d 1 /f
