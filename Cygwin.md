@@ -40,6 +40,14 @@ When you're done with these platform-specific steps, return to [Source Installat
 - Note: would have loved to use gfortran, but my understanding is that it is fundamentally not compatible with the rest of the visual studio building tools.
 - now that I have so many compilers installed on my machine, I had to add `export CMAKE_FLAGS='-G "Visual Studio 10 Win64"'` to my `~/.bashrc` to make sure it was running the correct generator.
 
+### To disable the debug question everytime matlab crashes running unit tests
+From a DOS prompt
+```
+reg add "HKEY_CURRENT_USER\Software\Microsoft\Windows\Windows Error Reporting\ExcludedApplications" /v "MATLAB.exe" /t REG_SZ /d 1 /f
+reg.exe add "HKCU\Software\Microsoft\Windows\Windows Error Reporting" /v "DontShowUI" /t REG_DWORD /d 1 /f
+```
+
+
 #### Building LCM (not required for drake-distro "minimal")
 
 The LCM build still require manual intervention.  
