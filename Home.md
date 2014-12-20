@@ -30,7 +30,6 @@ If you would like to cite Drake in your academic publications, we suggest the fo
 <strong>Requirements:</strong>
 <ul>
   <li> MATLAB version 7.6 or above
-  <li> Simulink
 </ul>
 
 <strong>Next steps:</strong>
