@@ -67,3 +67,6 @@ Note that this is slow -- it starts a fresh instance of MATLAB for every individ
 
 If you have problems, please check the [[FAQ]].  If the solution is not there, or if you discover something missing from our installation instructions or lists of prerequisites, then please [file an issue](https://github.com/RobotLocomotion/drake/issues/new) and label it as <em>installation</em>.
 
+### Stay up to date
+
+The drake distributions (rigidbody, etc) contain a peg revision of drake as a git submodule; this revision is intended to be stable but lags behind the master branch of drake by a few weeks.  If you would like to obtain the bleeding-edge version of drake, `cd` into the drake subdirectory and do a `git pull master`.  This is especially useful if you are ready to contribute your work back to the main repository with a [pull request](https://help.github.com/articles/using-pull-requests/).
