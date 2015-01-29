@@ -13,8 +13,6 @@ git clone https://github.com/RobotLocomotion/drake-distro.git --recursive -b [di
 ```
 where <code>[distro]</code> is one of 
 * <code>minimal</code> - include drake and spotless (all open-source)
-* <code>bullet</code> - drake, spotless, eigen, and bullet (all open-source).  enables mex implementations of the rigid-body dynamics engine with bullet collision detection.
-* <code>lcm</code> - drake, spotless, and lcm (all open-source)
 * <code>rigidbody</code> - drake, spotless, lcm, libbot, bullet, avl, and xfoil (all open-source)
 * <code>master</code> - all of the pods used in drake.  (intended for members of the Robot Locomotion Group only - requires access to our shared licenses.  You must be added to the permissions in github in order to get all of the pods.).
 
