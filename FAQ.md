@@ -66,7 +66,7 @@ make[5]: *** No rule to make target `/usr/lib/x86_64-linux-gnu/libGL.so', needed
 http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.html
 
 <hr>
-<strong>Q8.</strong> Can't find `jpeglib.h` when compiling bot2-vis on Mac.
+<strong>Q8.</strong> Can't find `jpeglib.h` when compiling bot2-vis on Mac.  Or can't find `gmp.h` when compiling bertini.  
 
-<strong>A8.</strong> Make sure you've installed the xcode command line tools with `xcode-select --install`, then `rm bot2-vis/pod-build` and run `make` again.
+<strong>A8.</strong> Make sure you've installed the xcode command line tools with `xcode-select --install`, then `make clean` and `make` again.
 
