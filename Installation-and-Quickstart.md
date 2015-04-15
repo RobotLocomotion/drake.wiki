@@ -1,6 +1,6 @@
 ### Installing MATLAB
 
-Drake is a MATLAB-based toolbox.  It requires:
+Drake is a primarily a MATLAB-based toolbox (though we are porting more and more to stand-alone C++).  To use the MATLAB interface, it requires:
 * MATLAB R2012a or later 
 
 Many of the features also use:
