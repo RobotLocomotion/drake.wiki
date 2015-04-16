@@ -67,4 +67,4 @@ If you have problems, please check the [[FAQ]].  If the solution is not there, o
 
 ### Stay up to date
 
-The drake distributions (rigidbody, etc) contain a peg revision of drake as a git submodule; this revision is intended to be stable but lags behind the master branch of drake by a few weeks.  If you would like to obtain the bleeding-edge version of drake, `cd` into the drake subdirectory and do a `git pull master`.  This is especially useful if you are ready to contribute your work back to the main repository with a [pull request](https://help.github.com/articles/using-pull-requests/).
+The drake distributions (rigidbody, etc) contain a peg revision of drake as a git submodule; this revision is intended to be stable but lags behind the master branch of drake by a few weeks.  If you would like to obtain the bleeding-edge version of drake, `cd` into the drake subdirectory and do `git pull master --recurse-submodules; git submodule update --recursive`.  This is especially useful if you are ready to contribute your work back to the main repository with a [pull request](https://help.github.com/articles/using-pull-requests/).
