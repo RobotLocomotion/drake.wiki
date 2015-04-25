@@ -70,3 +70,11 @@ http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.ht
 
 <strong>A8.</strong> Make sure you've installed the xcode command line tools with `xcode-select --install`, then `make clean` and `make` again.
 
+<hr>
+<strong>Q9.</strong> In MATLAB on OSX Yosemite, you may see the following error when calling LCM:
+
+"LC singleton fail: java.net.SocketException: Can't assign requested address"
+
+<strong>A9.</strong>
+Apply the resolution described here: https://github.com/RobotLocomotion/drake/issues/558
+
