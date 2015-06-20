@@ -23,7 +23,11 @@ eval `~/drake-distro/drake/util/mex_cygwin_env.pl`
 ```
 Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`).  This is a standard environment variable that is not passed through to SSH by default.
 
-
+Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you should also add
+```
+export CMAKE_FLAGS='-G "Visual Studio 12 2013 Win64"'
+```
+(with your compiler inserted as appropriate) to your `.bashrc` to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
 ---------
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
