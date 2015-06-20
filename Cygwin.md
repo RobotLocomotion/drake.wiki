@@ -27,7 +27,9 @@ Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you shoul
 ```
 export CMAKE_FLAGS='-G "Visual Studio 12 2013 Win64"'
 ```
-(with your compiler inserted as appropriate) to your `.bashrc` to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
+with your compiler inserted as appropriate, to your `.bashrc` to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
+
+
 ---------
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
