@@ -27,7 +27,8 @@ Before running build, you will need to follow the instructions for your host sys
 * [Mac (using homebrew -- recommended for mac)](Homebrew)
 * [Mac (using macports)](MacPorts)
 * [Ubuntu (using apt-get)](Ubuntu)
-* [Windows (using cygwin)](Cygwin)
+* [Windows](Windows)
+* [Windows (using cygwin)](Cygwin) 
 
 (Note: there has been reported success building on Redhat using the Ubuntu installation instructions, and changing `apt-get` to `yum` inside the `install_prereqs.sh`, but we haven't tested that ourselves).
 
