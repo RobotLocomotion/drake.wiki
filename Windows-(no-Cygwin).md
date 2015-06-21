@@ -6,3 +6,17 @@ Note: These instructions assume that you have followed the instructions [here](F
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html) (binary version). Say yes when the CMake installer offers to add itself to your system path.
 - Install GNU Win32 Apps (all have easy installers): [Make](http://gnuwin32.sourceforge.net/packages/make.htm), [WGet](http://gnuwin32.sourceforge.net/packages/wget.htm), [Bzip2](http://gnuwin32.sourceforge.net/packages/bzip2.htm), [Sed](http://gnuwin32.sourceforge.net/packages/sed.htm)
 - Install [pkg-config-lite](http://sourceforge.net/projects/pkgconfiglite/files/) or another pkg-config win32 implementation of your choosing.
+
+### Setting up your shell environment
+
+Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you should also set the environment variable
+```
+SET CMAKE_FLAGS='-G "Visual Studio 12 2013 Win64"'
+```
+with your compiler inserted as appropriate, to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
+
+
+---------
+
+When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
+
