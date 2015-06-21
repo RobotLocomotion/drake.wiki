@@ -4,5 +4,5 @@ Note: These instructions assume that you have followed the instructions [here](F
 
 - Install [Java's JDK](http://www.oracle.com/technetwork/java/javase/downloads/) and add the executable directory, e.g. `C:\Program Files\Java\jdk1.7.0_51\bin` to your [system path](http://www.java.com/en/download/help/path.xml). 
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html) (binary version). Say yes when the CMake installer offers to add itself to your system path.
-- Install [GNU Make](http://gnuwin32.sourceforge.net/packages/make.htm), [WGet](http://gnuwin32.sourceforge.net/packages/wget.htm), [Tar](http://gnuwin32.sourceforge.net/packages/gtar.htm), [Sed](http://gnuwin32.sourceforge.net/packages/gtar.htm)
+- Install [GNU Make](http://gnuwin32.sourceforge.net/packages/make.htm), [WGet](http://gnuwin32.sourceforge.net/packages/wget.htm), [Bzip2](http://gnuwin32.sourceforge.net/packages/bzip2.htm), [Sed](http://gnuwin32.sourceforge.net/packages/sed.htm)
 - Install [pkg-config-lite](http://sourceforge.net/projects/pkgconfiglite/files/) or another pkg-config win32 implementation of your choosing.
