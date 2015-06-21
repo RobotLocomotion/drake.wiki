@@ -40,7 +40,7 @@ When you're done with these platform-specific steps, return to [Source Installat
 
 ### Other handy notes: 
 
-#### To compile Fortran pods (e.g. snopt, avl, xfoil, ...)
+#### To compile Fortran pods (e.g. avl, xfoil, ...)
 - I believe you need Visual Studio (not just Visual C++).  I installed Visual Studio 10 (full version, which requires the license, but Express will *probably* work)
 - Installed Intel Parallel Studio XE Cluster (for ifort compiler, requires a license). 
 - Note: would have loved to use gfortran, but my understanding is that it is fundamentally not compatible with the rest of the visual studio building tools.
@@ -54,20 +54,4 @@ reg add "HKCU\Software\Microsoft\Windows\Windows Error Reporting" /v "DontShowUI
 ```
 
 
-#### Building LCM (not required for drake-distro "minimal")
 
-The LCM build still require manual intervention.  
-
-- Install Visual Studio Express 2010 (or 2013)
-- Install GTK components
-  - Download the [GTK3 All-in-one bundle](http://www.gtk.org/download/). This includes all the needed dependencies.
-  - Extract
-  - Copy the `.dll` files from `<GTK root>\bin` to `<GTK root>\lib`. LCM will look for them there.
-- Edit system environment variables
-  - Create a new variable `GLIB_PATH` with value `<GTK root>`
-  - Add `<GTK root>` to Path
-- Build LCM
-  - Open <drake-distro>/lcm/lcm-1.0.0/WinSpecific/LCM.sln with Visual Studio
-  - Switch to "Release" mode
-  - Build the solution
-- Copy files to <drake-distro>/build/
