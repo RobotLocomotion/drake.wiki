@@ -6,7 +6,7 @@ The [installation and quickstart](Installation-and-QuickStart) contains prerequi
 
 <h3>User Manual</h3>
 
-The PDF in the source directory [doc/drake.urdf](https://github.com/RobotLocomotion/drake/raw/master/doc/drake.pdf) contains a conceptual overview of Drake and includes examples to enable you to better understand Drake.
+[This chapter](https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake) contains a conceptual overview of Drake and includes examples to help you get started.
 
 <h3>Doxygen</h3>
 
