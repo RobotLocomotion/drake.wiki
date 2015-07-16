@@ -30,7 +30,8 @@ If you would like to cite Drake in your academic publications, we suggest the fo
 
 <strong>Next steps:</strong>
 <ul>
-<li>Visit the [[Installation and QuickStart]]  page to get started.
-<li>Visit the [[FAQ]] for answers to common questions.
-<li>Visit the [[Documentation]] page for the more complete documentation.
+<li>Visit the [[Installation and QuickStart]]  page to get started.</li>
+<li>Visit the [Introduction and Examples](http://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake) user guide.</li>
+<li>Visit the [[FAQ]] for answers to common questions.</li>
+<li>Visit the [[Documentation]] page for the more complete documentation.</li>
 </ul>
