@@ -9,5 +9,5 @@
 * [[Video Tutorials]]
 
 [[FAQ]] <br>
-[[Upcoming Features]] <br>
+[Upcoming Features](https://github.com/RobotLocomotion/drake/issues?q=is%3Aopen+is%3Aissue+label%3A%22type%3Aproposed+feature%22) <br>
 
