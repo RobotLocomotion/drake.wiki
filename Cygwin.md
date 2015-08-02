@@ -1,4 +1,4 @@
-Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the Windows SDK -- note that MATLAB 2012a only supports v7.1 -- and installed Visual C++ 2010 SP1), to add MATLAB to your system path, and to clone drake.
+Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the free [Microsoft Visual Studio Community](http://visualstudio.com)), to add MATLAB to your system path, and to clone drake.
 
 ### Installing prerequisites
 
@@ -25,7 +25,7 @@ Note: You should update the PROCESS_ARCHITECTURE for your system (you can find i
 
 Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you should also add
 ```
-export CMAKE_FLAGS='-G "Visual Studio 12 2013 Win64"'
+export CMAKE_FLAGS='-G "Visual Studio 14 2015 Win64"'
 ```
 with your compiler inserted as appropriate, to your `.bashrc` to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
 
