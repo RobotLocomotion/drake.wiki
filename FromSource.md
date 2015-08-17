@@ -69,3 +69,11 @@ git pull
 make
 ```
 This is especially useful if you are ready to contribute your work back to the main repository with a [pull request](https://help.github.com/articles/using-pull-requests/).
+
+### For developers
+
+We'd love to get your contributions to the project.  The standard github workflow is to fork the drake repository into your own github account, push your changes into a branch on that account, then (when your code is definitely ready) open a pull request via the github website.  Your code will undergo a code review and will run the unit and regression tests on a number of build servers.  You can run those tests locally by running `make test` from the commandline -- but note that it could run for a few hours depending on your machine.  
+
+Here are some tips for using our favorite IDEs for development with Drake
+- https://github.com/tkoolen/drake/wiki/CLion-setup-(experimental)
+- https://github.com/tkoolen/drake/wiki/Eclipse-setup-(experimental)
