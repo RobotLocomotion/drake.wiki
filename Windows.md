@@ -1,7 +1,7 @@
 # This method is currently in development.  Use the cygwin instructions for windows.
 
 
-Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the free [Microsoft Visual Studio Community](http://visualstudio.com), just [make sure you install the VC++ component](https://msdn.microsoft.com/en-us/library/60k1461a.aspx) ), to add MATLAB to your system path, and to clone drake.
+Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the free [Microsoft Visual Studio Community](https://go.microsoft.com/fwlink/?LinkId=532495&clcid=0x409), just [make sure you install the VC++ component](https://msdn.microsoft.com/en-us/library/60k1461a.aspx) ), to add MATLAB to your system path, and to clone drake.
 
 ### Installing prerequisites
 
