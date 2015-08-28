@@ -13,14 +13,23 @@ by underscores.
 
 Note: Many of the files in the repository were written before this style guide, or did not follow it precisely.  If you find style errors, go ahead and change it and submit a pull request.  
 
-### In MATLAB:
+### In C++:
 * Always prefer long, human-readable variable/method/class names to short acronyms.
 * Class names (and therefore class filenames/directories) are CamelCased
 * Methods names are camelCased
 * Variable names are under_scored
 * Variable names that describe a matrix (instead of vector/scalar) are Under_scored.
-* Global variables are under_scored with a leading g_ added
-* Constants are ALL_CAPITALS
+* Filenames for .cpp and .h files which define a class are CamelCased.
+* Filenames for .cpp and .h files which define a primarily non-class methods are camelCased.
+* Header files should only include other header files if they are absolutely necessary for that header.
+* No `using` in header's global namespace.
+* Manually provide user gradients only when we know more than AutoDiffScalar possibly could (e.g. sparsity of the gradients).
+* Use exceptions for error handling.  Essential control loops must be exception safe.
+* Aim for no dynamic allocation in the inner simulation/control loops.  Code should be still be thread-safe (e.g. be careful with pre-allocations). 
+* Classes and methods should be documented using [doxygen](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html).  
+
+### In MATLAB:
+* All of the above rules still hold as relevant (e.g. variable names).
 * A short list of variable name exceptions for common acronyms:
    * `rpy` or `somethingRPY` (for roll-pitch-yaw)
 * All classes and methods should be commented with doxygen compatible formatting (using the tags `@param` to describe each input, `@option` to describe the elements of an option structure, `@retval` to describe each output, and `@default` to describe default values for an input.  Class methods need not document the trivial first input argument (which is the class object) with a `@param` tag.
@@ -29,15 +38,6 @@ Note: Many of the files in the repository were written before this style guide, 
 * All methods (including mex) should treat `nargout==0` as if we received `nargout==1` 
 * The `codeCheck` utility will run `mlint` on the code with appropriate warnings disabled.  Eventually, the code should pass this check (but we're still far from it)
 
-### In C++:
-* All of the above rules still hold.
-* Member variables are under_scored with a leading m_ added
-* Filenames for .cpp and .h files which define a single class are CamelCased.
-* Filenames for .cpp and .h files which define a single method are camelCased.
-* Filenames for any other .cpp and .h files are under_scored.
-* Header files should only include other header files if they are absolutely necessary for that header.
-* No template instantiations in header files.
-* Prefer a single mex access method (e.g. with an integer COMMAND as the first argument) to many mex function, to reduce shared memory complexity, file size, and compile time.
 
 ### In JAVA:
 * Every class and method should have a brief _javadoc_ associated with it.
