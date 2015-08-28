@@ -7,7 +7,7 @@ Now you can install the prerequisites
 sudo port selfupdate
 make options # use the gui to choose which externals you want, then run generate before exiting
 make download-all 
-./install_prerequisites.sh macports
+sudo ./install_prerequisites.sh macports
 ```
 
 Finally, add the line
