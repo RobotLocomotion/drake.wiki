@@ -2,9 +2,12 @@ We have provided some scripts to simplify the installation of prerequisites.  Ho
 * XQuartz / X11
 * XCode and the command line tools (`xcode-select --install`)
 
-The installation instructions will have you calling macports to install prerequisites.  Take a minute to run:
+Now you can install the prerequisites 
 ```
 sudo port selfupdate
+make options # use the gui to choose which externals you want, then run generate before exiting
+make download-all 
+./install_prerequisites.sh macports
 ```
 
 Finally, add the line
