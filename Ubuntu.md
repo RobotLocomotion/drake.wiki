@@ -1,9 +1,6 @@
-We have provided some scripts to simplify the installation of prerequisites.  Simply run the following
-
+The installation instructions will help you call apt-get to install prerequisites.  Take a minute to run:
 ```
-cd drake-distro
 sudo apt-get update
-sudo ./install_prereqs.sh ubuntu
 ```
 
 You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
