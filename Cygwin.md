@@ -7,8 +7,17 @@ Note: These instructions assume that you have followed the instructions [here](F
 
 We have attempted to automate the installation of the remaining prerequisites for you, using the cygwin installer.  To use this, simply:
 - download the [Cygwin installation executable](http://www.cygwin.com/install.html), and save it to a file named cygwin-setup.exe somewhere in your path (for instance `C:\cygwin64\usr\local\bin`)
-- startup a new cygwin shell with administrator privileges (using a right-click on windows 8).  
-- do `cd drake-distro`, then run `./install_prereqs.sh cygwin` to install pod-specific dependencies using the cygwin installer.
+```
+cd drake-distro
+make options # use the gui to choose which externals you want, then run generate before exiting
+make download-all 
+```
+- startup a new cygwin shell with administrator privileges (using a right-click on windows 8).  Then run
+```
+cd drake-distro
+./install_prereqs.sh cygwin
+```
+to install pod-specific dependencies using the cygwin installer.
 
 ### Setting up your shell environment
 
