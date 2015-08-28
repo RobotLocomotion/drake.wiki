@@ -2,15 +2,10 @@ We have provided some scripts to simplify the installation of prerequisites.  Ho
 * XQuartz / X11
 * XCode and the command line tools (`xcode-select --install`)
 
-Then run the following
-
+The installation instructions will have you calling homebrew to install prerequistes.  Take a minute to run:
 ```
-cd drake-distro
 sudo port selfupdate
-sudo ./install_prereqs.sh macports
 ```
-
-You will see some warnings for packages that are already installed, and because not all PODs attempt to install prerequisites.  This is expected (and should get cleaned up eventually).
 
 Finally, add the line
 ```
