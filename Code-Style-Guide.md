@@ -27,6 +27,7 @@ Note: Many of the files in the repository were written before this style guide, 
 * Use exceptions for error handling.  Essential control loops must be exception safe.
 * Aim for no dynamic allocation in the inner simulation/control loops.  Code should be still be thread-safe (e.g. be careful with pre-allocations). 
 * Classes and methods should be documented using [doxygen](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html).  
+* Embrace templates/C++11 when it makes the code more correct (more clear readable also implies more correct).  Minimize template requirements on public interfaces.  Avoid explicit template instantiations in cpp files when possible.
 
 ### In MATLAB:
 * All of the above rules still hold as relevant (e.g. variable names).
