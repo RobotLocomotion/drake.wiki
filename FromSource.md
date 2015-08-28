@@ -32,11 +32,10 @@ Before running build, you will need to follow the instructions for your host sys
 
 ```
 cd drake-distro
-make options # optional: select what external tools to install with drake
 make
 ```
 **NOTE: DO NOT USE `sudo make`** here.
-Following the pods guidelines, make will automatically perform a local installation.  Just `make` is sufficient, and will prevent problems later.
+Following the pods guidelines, make will automatically perform a local installation.  Just `make` is sufficient, and will prevent problems later.  Feel free to use `make -j` if your platform supports it.
 
 ### Test your installation
 
