@@ -11,7 +11,7 @@ Note: These instructions assume that you have followed the instructions [here](F
 cd drake-distro
 make options    # select the externals you'd like (note some require licenses)
 ```
-Make sure you let cmake (c)onfigure and (g)enerate before you exit.
+Make sure you let cmake (c)onfigure and (g)enerate before you exit the options gui.
 
 
 ### Setting up your shell environment
