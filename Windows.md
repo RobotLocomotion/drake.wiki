@@ -6,6 +6,13 @@ Note: These instructions assume that you have followed the instructions [here](F
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html) (binary version). Say yes when the CMake installer offers to add itself to your system path.
 - Install GNU Win32 Apps (all have easy installers): [make](http://gnuwin32.sourceforge.net/packages/make.htm), [wget](http://gnuwin32.sourceforge.net/packages/wget.htm), [bzip2](http://gnuwin32.sourceforge.net/packages/bzip2.htm), [sed](http://gnuwin32.sourceforge.net/packages/sed.htm), [grep](http://gnuwin32.sourceforge.net/packages/grep.htm), [tar](http://gnuwin32.sourceforge.net/packages/libarchive.htm), [unzip](http://gnuwin32.sourceforge.net/packages/unzip.htm)
 - Install [pkg-config-lite](http://sourceforge.net/projects/pkgconfiglite/files/) or another pkg-config win32 implementation of your choosing.  Be sure to add `[...]\pkg-config-lite-0.28-1\bin` to your path.
+- Drake will locally build and install the remaining prerequisites.  Open up a shell (the mingw bash shell installed with git is a favorite) and run
+```
+cd drake-distro
+make options    # select the externals you'd like (note some require licenses)
+```
+Make sure you let cmake (c)onfigure and (g)enerate before you exit.
+
 
 ### Setting up your shell environment
 
