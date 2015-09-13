@@ -1,5 +1,5 @@
 [[Home]] <br>
-[Gallery](http://groups.csail.mit.edu/locomotion/drake/gallery.html) <br>
+[Gallery](http://drake002.csail.mit.edu/drake/gallery.html) <br>
 [[Documentation]] <br>
 * [[Installation and QuickStart]] 
 * [Introduction and Examples](https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake)
