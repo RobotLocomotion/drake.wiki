@@ -1,7 +1,8 @@
 You can install the prerequisites 
 ```
 sudo apt-get update
-make options # use the gui to choose which externals you want, then run generate before exiting
+sudo apt-get install cmake
+make options # use the gui to choose which externals you want, then press c to configure, then g to generate makefiles and exit
 make download-all 
 sudo ./install_prerequisites.sh ubuntu
 ```
