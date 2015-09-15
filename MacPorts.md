@@ -5,9 +5,10 @@ We have provided some scripts to simplify the installation of prerequisites.  Ho
 Now you can install the prerequisites 
 ```
 sudo port selfupdate
-make options # use the gui to choose which externals you want, then run generate before exiting
+sudo port install cmake
+make options # use the gui to choose which externals you want, then press c to configure, then g to generate makefiles and exit
 make download-all 
-sudo ./install_prerequisites.sh macports
+sudo ./install_prereqs.sh macports
 ```
 
 Finally, add the line
