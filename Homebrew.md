@@ -5,9 +5,10 @@ We have provided some scripts to simplify the installation of prerequisites.  Ho
 Now you can install the prerequistes 
 ```
 brew update
-make options # use the gui to choose which externals you want, then run generate before exiting
+brew install cmake
+make options # use the gui to choose which externals you want, then press c to configure, then g to generate makefiles and exit
 make download-all 
-./install_prerequisites.sh homebrew
+./install_prereqs.sh homebrew
 ```
 
 Finally, add the line
