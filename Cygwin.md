@@ -4,6 +4,7 @@ Note: These instructions assume that you have followed the instructions [here](F
 
 - Install [Java's JDK](http://www.oracle.com/technetwork/java/javase/downloads/) and add the executable directory, e.g. `C:\Program Files\Java\jdk1.7.0_51\bin` to your [system path](http://www.java.com/en/download/help/path.xml). 
 - Install [CMake](http://www.cmake.org/cmake/resources/software.html) (binary version). Note: [we recommend that you do not install the cygwin version of cmake](https://www.mail-archive.com/cmake@cmake.org/msg14286.html) if you are using the Windows SDK or Microsoft Visual Studio as your compiler.  Say yes when the CMake installer offers to add itself to your system path.
+- If you have installed the 64-bit version of MATLAB then you must tell CMAKE to build drake as a 64-bit library.  Create a new system environment variable `CMAKE_FLAGS` and set it to, e.g. `-G "Visual Studio 14 2015 Win64"`.  
 - Now run
 ```
 cd drake-distro
@@ -32,13 +33,6 @@ fi
 eval `~/drake-distro/drake/util/mex_cygwin_env.pl` 
 ```
 Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`).  This is a standard environment variable that is not passed through to SSH by default.
-
-Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you should also add
-```
-export CMAKE_FLAGS='-G "Visual Studio 14 2015 Win64"'
-```
-with your compiler inserted as appropriate, to your `.bashrc` to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
-
 
 ---------
 
