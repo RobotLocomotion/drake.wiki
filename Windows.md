@@ -20,10 +20,17 @@ Note: If you are on a 64-bit machine (and you want to link w/ 64-bit), you shoul
 ```
 SET CMAKE_FLAGS='-G "Visual Studio 12 2013 Win64"'
 ```
-with your compiler inserted as appropriate, to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit. 
-
+with your compiler inserted as appropriate, to tell `cmake` to use the 64-bit generator.  You might be forced to do this (or not) if your matlab libraries are 64-bit or 32-bit.  Note that you might have to restart the shell for your changes to environment variables to take effect.
 
 ---------
+
+Now you can complete the build
+```
+cd drake-distro
+make
+```
+
+If your make appears to get stuck half-way through, it's likely the `git` is asking you for a password for a password-protected component.  This will not happen if you select only public, non-password externals or have your git credentials cached.  We're looking for the best solution here.
 
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
 
