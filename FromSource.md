@@ -16,6 +16,12 @@ git clone https://github.com/RobotLocomotion/drake.git drake-distro
 
 Note: the build process may encounter problems if you have unusual characters like parentheses in the absolute path to the drake-distro directory (see [#394](https://github.com/RobotLocomotion/drake/issues/394)).
 
+### If you hope to use any of the private externals
+
+Drake includes support for some externals which we are not able to redistribute directly 
+(SNOPT, SEDUMI, BERTINI, ...).  In order to have drake locally install these for you, you must have access to the corresponding private github repositories, and must set your machine up with SSH keys.  Follow the instructions here:
+https://help.github.com/articles/generating-ssh-keys/
+
 ### Mandatory platform specific instructions
 
 Before running build, you will need to follow the instructions for your host system:
