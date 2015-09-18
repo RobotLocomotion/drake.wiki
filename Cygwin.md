@@ -29,8 +29,6 @@ to install pod-specific dependencies using the cygwin installer.
 if [ "$SSH_TTY" ]; then
   export PROCESSOR_ARCHITECTURE="AMD64"
 fi
-
-eval `~/drake-distro/drake/util/mex_cygwin_env.pl` 
 ```
 Note: You should update the PROCESS_ARCHITECTURE for your system (you can find it by running `cmd.exe` and typing `echo %PROCESSOR_ARCHITECTURE%`).  This is a standard environment variable that is not passed through to SSH by default.
 
