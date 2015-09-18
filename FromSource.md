@@ -19,7 +19,9 @@ Note: the build process may encounter problems if you have unusual characters li
 ### If you want to use the private externals
 
 Drake includes support for some externals which we are not able to redistribute directly 
-(SNOPT, SEDUMI, BERTINI, ...).  In order to have drake locally install these for you, you must have access to the corresponding private github repositories, and must set your machine up with SSH keys.  Follow the instructions here:
+(SNOPT, SEDUMI, BERTINI, ...).  In order to have drake locally install these for you, you must have access to the corresponding private github repositories, and must set your machine up with SSH keys.  
+
+Follow the instructions here:
 https://help.github.com/articles/generating-ssh-keys/
 
 This capability is primarily meant for members of our team and close collaborators with whom we share licenses.
