@@ -1,7 +1,7 @@
 Note: This is brand new and relatively untested.  Please report any issues you have.
 
 Download the appropriate binary release for your platform
-[[https://github.com/RobotLocomotion/drake-distro/releases]]
+[[https://github.com/RobotLocomotion/drake/releases]]
 
 Extract the archive file into a folder of your choice (mine is called "drake-distro"). The included `install.sh` script must be run once before using the software.  After that, start MATLAB, then change directories (in MATLAB) into the `drake-distro/drake` folder and at the MATLAB prompt do
 ```
