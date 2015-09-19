@@ -53,7 +53,7 @@ typedef UINT16_T CHAR16_T;
 <hr>
 <strong>Q6.</strong> Undefined symbol "___sincos_stret" on Mac.  
 
-<strong>A6.</strong> This is an optization in the XCode 5.  Update your mexopts.sh to make sure your MACOSX_DEPLOYMENT_TARGET is set to 10.9.  (It's best to just search and replace 10.8 for 10.9)
+<strong>A6.</strong> This is an optimization in the XCode 5.  Update your mexopts.sh to make sure your MACOSX_DEPLOYMENT_TARGET is set to 10.9.  (It's best to just search and replace 10.8 for 10.9)
 
 
 <hr>
@@ -78,3 +78,7 @@ http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.ht
 <strong>A9.</strong>
 Apply the resolution described here: https://github.com/RobotLocomotion/drake/issues/558
 
+<hr>
+<strong>Q10.</strong> `Could not find MEX_CC using mex -v` on Mac after updating XCode.  
+
+<strong>A10.</strong> Apply the resolution here: http://www.mathworks.com/matlabcentral/answers/243868-mex-can-t-find-compiler-after-xcode-7-update-r2015b
