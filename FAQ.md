@@ -81,4 +81,4 @@ Apply the resolution described here: https://github.com/RobotLocomotion/drake/is
 <hr>
 <strong>Q10.</strong> `Could not find MEX_CC using mex -v` on Mac after updating XCode.  
 
-<strong>A10.</strong> Apply the resolution here: http://www.mathworks.com/matlabcentral/answers/243868-mex-can-t-find-compiler-after-xcode-7-update-r2015b
+<strong>A10.</strong> Apply the resolution here: http://www.mathworks.com/matlabcentral/answers/243868-mex-can-t-find-compiler-after-xcode-7-update-r2015b . (you'll want to make sure you do it for both clang and clang++)
