@@ -6,6 +6,7 @@ Now you can install the prerequisites
 ```
 sudo port selfupdate
 sudo port install cmake
+cd drake-distro
 make options # use the gui to choose which externals you want, then press c to configure, then g to generate makefiles and exit
 make download-all 
 sudo ./install_prereqs.sh macports
