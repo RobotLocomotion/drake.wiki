@@ -81,4 +81,33 @@ Apply the resolution described here: https://github.com/RobotLocomotion/drake/is
 <hr>
 <strong>Q10.</strong> `Could not find MEX_CC using mex -v` on Mac after updating XCode.  
 
-<strong>A10.</strong> Apply the resolution here: http://www.mathworks.com/matlabcentral/answers/243868-mex-can-t-find-compiler-after-xcode-7-update-r2015b . (you'll want to make sure you do it for both clang and clang++)
+<strong>A10.</strong> Open Matlab. Run
+```
+edit ([matlabroot '/bin/maci64/mexopts/clang_maci64.xml'])
+```
+
+Search for "MacOSX10.10". Toward the bottom, you will find four hits.
+
+Two of these hits (one on line 121, one on line 133 of the unmodified file) look like:
+
+```
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk" />
+```
+
+In both locations, copy this line, paste it on the next line and change the second one to "10.11", like this:
+
+```
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk" />
+<dirExists name="$$/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk" />
+```
+
+The other two hits (one on line 123, one on line 135 of the unmodified file) look like:
+
+```
+<cmdReturns name="find $$ -name MacOSX10.10.sdk" />
+```
+Repeat the copy/paste/modify 10.10 to 10.11 process for these lines.
+
+Repeat this whole process for `clang++_maci64.xml`, `gfortran.xml`, and `intel_fortran.xml`.
+
+(note: this is a slightly more thorough version of the resolution described here: http://www.mathworks.com/matlabcentral/answers/243868-mex-can-t-find-compiler-after-xcode-7-update-r2015b ).
