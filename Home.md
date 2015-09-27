@@ -43,7 +43,7 @@ Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http:
   - Humanoids (most notably including the bulk of our codebase for Atlas from <a href="http://drc.mit.edu">MIT's Entry in the DARPA Robotics Challenge</a>)
   - Wheeled vehicle models (coming soon)
 - Other 
-  - Advanced visualization tools, including our user interface from the DARPA Robotics Challenge
+  - Advanced visualization tools, including parts of our user interface from the DARPA Robotics Challenge (with more coming soon)
   - Hardware / network interfaces  
 
 Most of these models/tools are described in <a href="https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake">the companion textbook from an MIT course/MOOC</a>.  We've also recently started populating the <a href="http://drake002.csail.mit.edu/drake/gallery.html">Drake Gallery</a> (contributions welcome!).
