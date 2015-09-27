@@ -18,7 +18,7 @@ Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http:
   - Finite-time verification (e.g. forward/backward reachability analysis)
 - Planning 
   - Rich/fast inverse kinematics
-  - Trajectory optimization (kinematic and dynamic);  Many state-of-the-art algorithms here
+  - Trajectory optimization (kinematic and dynamic) -- many state-of-the-art algorithms here
   - Basic RRT/RRT* functionality
   - Gait planning for walking robots
   - Grasp optimization for manipulation
