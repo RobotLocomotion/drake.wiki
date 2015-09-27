@@ -50,6 +50,8 @@ Most of these models/tools are described in <a href="https://people.csail.mit.ed
 
 We hope you find this tool useful.   Please engage us <a href="https://github.com/RobotLocomotion/drake/issues">via the issues tool</a> with comments, questions, success stories, and frustrations.  And please contribute your best bug fixes, features, and examples!
 
+Sign up for our (extremely low traffic) <a href="https://mailman.mit.edu:444/mailman/listinfo/drake-users">users mailing list</a>. 
+
 <strong>Citing Drake:</strong>
 
 If you would like to cite Drake in your academic publications, we suggest the following BibTeX citation:
