@@ -46,7 +46,7 @@ Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http:
   - Advanced visualization tools, including our user interface from the DARPA Robotics Challenge
   - Hardware / network interfaces  
 
-Most of these models/tools are described in <a href="https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake">the companion textbook from an MIT course/MOOC</a>.
+Most of these models/tools are described in <a href="https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake">the companion textbook from an MIT course/MOOC</a>.  We've also recently started populating the <a href="http://drake002.csail.mit.edu/drake/gallery.html">Drake Gallery</a>.
 
 We hope you find this tool useful.   Please engage us <a href="https://github.com/RobotLocomotion/drake/issues">via the issues tool</a> with comments, questions, success stories, and frustrations.  And please contribute your best bug fixes, features, and examples!
 
