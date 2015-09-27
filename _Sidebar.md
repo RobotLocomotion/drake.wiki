@@ -10,4 +10,5 @@
 
 [[FAQ]] <br>
 [Upcoming Features](https://github.com/RobotLocomotion/drake/labels/type%3A%20on%20the%20roadmap) <br>
+[Users Mailing List](https://mailman.mit.edu:444/mailman/listinfo/drake-users)
 
