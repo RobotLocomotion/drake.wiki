@@ -14,3 +14,7 @@ Then <code>cd</code> into the examples directories and try some things out.  Her
 * <code>StateMachineControl.run()</code> in the <code>examples/PlanarMonopodHopper</code> directory
 
 Please note that you will have to run `addpath_drake` each time you start MATLAB, or [add it to your `startup.m`](http://www.mathworks.com/help/matlab/ref/startup.html).
+
+### Windows Specific
+
+In Windows, the `install.sh` script must be executed once from Cygwin before using the software.  In order to use the Drake visualizer in Windows, the `drake_visualizer.bat` file must be executed from the `build/` folder within Drake.
