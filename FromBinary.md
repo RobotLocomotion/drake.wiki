@@ -17,6 +17,8 @@ Please note that you will have to run `addpath_drake` each time you start MATLAB
 
 ### Windows Specific
 
+In certain cases, Microsoft's redistributable C++ runtime libraries need to be installed for mex files to work correctly in Windows.  They can be found here: http://www.microsoft.com/en-us/download/details.aspx?id=40784 
+
 In order to use the Drake visualizer in Windows, the `drake_visualizer.bat` file must be executed from the `build/` folder within Drake.
 
 ### Linux Specific
