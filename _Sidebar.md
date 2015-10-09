@@ -2,7 +2,7 @@
 [Gallery](http://drake002.csail.mit.edu/drake/gallery.html) <br>
 [[Documentation]] <br>
 * [[Installation and QuickStart]] 
-* [Introduction and Examples](https://people.csail.mit.edu/russt/underactuated/underactuated.html?chapter=drake)
+* [Introduction and Examples](http://underactuated.csail.mit.edu/underactuated.html?chapter=drake)
 * [Doxygen](http://drake002.csail.mit.edu/drake/doxygen/)
 * [URDF Reference](http://drake002.csail.mit.edu/drake/urdf/drakeURDF.html)
 * [[Code Style Guide]]
