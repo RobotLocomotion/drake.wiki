@@ -10,4 +10,22 @@ make download-all
 sudo ./install_prereqs.sh ubuntu
 ```
 
+The version of the standard C++ libraries that are shipped with the Linux distribution of MATLAB is severely outdated and can cause problems when running mex files that are built against a newer version of the standard.  The typical error message in this case reports `Invalid MEX-Files`
+
+To work around this issue, the symbolic link for the standard C++ library provided by MATLAB must be redirected to point to a more up-to-date version.
+
+First, make sure that a suitable version of the standard library is installed:
+
+```
+sudo apt-get install g++-4.4
+```
+
+Now, the symbolic link in MATLAB must be updated to point to the version that was just installed in `/usr/lib`.  An example for MATLAB R2014a is shown below:
+
+```
+cd /usr/local/MATLAB/R2014a/sys/os/glnxa64
+sudo rm libstdc++.so.6
+sudo ln -s /usr/lib/gcc/x86_64-linux-gnu/4.4/libstdc++.so libstdc++.so.6
+```
+
 When you're done with these platform-specific steps, return to [Source Installation](FromSource) to complete and test your installation.
