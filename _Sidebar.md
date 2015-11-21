@@ -3,7 +3,8 @@
 [[Documentation]] <br>
 * [[Installation and QuickStart]] 
 * [Introduction and Examples](http://underactuated.csail.mit.edu/underactuated.html?chapter=drake)
-* [Doxygen](http://drake002.csail.mit.edu/drake/doxygen/)
+* [Doxygen (MATLAB)](http://drake002.csail.mit.edu/drake/doxygen_matlab/)
+* [Doxygen (C++)](http://drake002.csail.mit.edu/drake/doxygen_cpp/)
 * [URDF Reference](http://drake002.csail.mit.edu/drake/urdf/drakeURDF.html)
 * [[Code Style Guide]]
 * [[Video Tutorials]]
