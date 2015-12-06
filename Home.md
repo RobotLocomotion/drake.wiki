@@ -13,9 +13,10 @@ Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http:
   - Primary limitations: code is optimized for analysis / planning / control design (as opposed to speed, generality)
 - Analysis
   - Find fixed points / trim conditions
-  - Local stability analysis (via linearization / semi-definite programming)
+  - Local stability/sensitivity analysis (via linearization / semi-definite programming)
   - Region of attraction analysis using sums-of-squares optimization 
   - Finite-time verification (e.g. forward/backward reachability analysis)
+  - Uncertainty quantification (coming soon)
 - Planning 
   - Rich/fast inverse kinematics
   - Trajectory optimization (kinematic and dynamic) -- many state-of-the-art algorithms here
