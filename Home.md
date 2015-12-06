@@ -1,7 +1,11 @@
 <img src="https://groups.csail.mit.edu/locomotion/drake/logo_w_text.jpg" width="80%"/>
 <!---<img src="https://raw.github.com/wiki/RobotLocomotion/drake/images/logo_w_text.jpg" width="80%"/>-->
 
-Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http://groups.csail.mit.edu/locomotion/">Robot Locomotion Group</a> at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). It is a collection of tools for analyzing the dynamics of our robots and building control systems for them in MATLAB and C++, with a heavy emphasis on optimization-based design/analysis.  Here is a quick summary of capabilities:
+Drake ("dragon" in Middle English) is a toolbox maintained by the <a href="http://groups.csail.mit.edu/locomotion/">Robot Locomotion Group</a> at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). It is a collection of tools for analyzing the dynamics of our robots and building control systems for them in MATLAB and C++, with a heavy emphasis on optimization-based design/analysis.  
+
+While there are an increasing number of simulation tools for robotics, most of them function like a black box -- commands go in, sensors come out.  Drake aims to simulate even very complex dynamics of robots (e.g. including friction, contact, aerodynamics, ...), but always with an emphasis on exposing the structure in the governing equations (sparsity, analytical gradients, polynomial structure, uncertainty quantification, ...) and making this information available for advanced planning, control, and analysis algorithms.  Drake also aims to provide open-source implementations for many of these state-of-the-art algorithms -- and we are excited to accept user contributions which fill out these lists.
+
+Here is a quick summary of capabilities:
 - Simulation
   - Rigid-body dynamics including contact/collisions (hybrid+LCP) and kinematic loops
   - Basic aerodynamics/fluid dynamics
