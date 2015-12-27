@@ -1,4 +1,4 @@
-Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler (I used the free [Microsoft Visual Studio Community](http://visualstudio.com), just [make sure you install the VC++ component](https://msdn.microsoft.com/en-us/library/60k1461a.aspx) ), to add MATLAB to your system path, and to clone drake.
+Note: These instructions assume that you have followed the instructions [here](FromSource) to setup MATLAB, call `mex -setup` to set up a compatible compiler ( [Microsoft Visual Studio 2015 Community](http://visualstudio.com) on windows, and [make sure you install the VC++ component](https://msdn.microsoft.com/en-us/library/60k1461a.aspx) ), to add MATLAB to your system path, and to clone drake.
 
 ### Installing prerequisites
 
