@@ -1,3 +1,5 @@
+This page contains links to developer resources. 
 [Coding Style](Code-Style-Guide)
 
-[Interaction with Jenkins](Interaction with Jenkins)
+[GitHub PR Interaction with Jenkins](Interaction with Jenkins)
+
