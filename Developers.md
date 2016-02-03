@@ -1,5 +1,5 @@
 [Coding Style](https://github.com/RobotLocomotion/drake/wiki/Code-Style-Guide)
-[Code-Style-Guide]
+[[Code-Style-Guide]]
 ## Interaction with Jenkins build server on GitHub
 
 When a new pull request is opened in the project and the author of the pull request is not a member of the GitHub project or whitelisted, the Jenkins GitHub Pull Request Builder will ask "Can one of the admins verify this patch?"
